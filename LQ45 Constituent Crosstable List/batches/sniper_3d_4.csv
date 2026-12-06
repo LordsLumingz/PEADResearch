@@ -1,0 +1,53 @@
+ticker,fiscal_year,period_type,currency,value,metric_type,shares_m,split_note,release_date,source_domain
+BRPT,2015,FY,USD,-5355000,Net_Income_Attributable,6979.89,pre-2017-2:1-split & pre-2019-5:1-split,,barito-pacific.com
+BRPT,2015,FY,USD,-0.001,Basic_EPS,6979.89,pre-2017-2:1-split & pre-2019-5:1-split,,barito-pacific.com
+BRPT,2016,6M,USD,49300000,Net_Income_Attributable,6979.89,pre-2017-2:1-split & pre-2019-5:1-split,,kontan.co.id
+BRPT,2016,9M,USD,93380000,Net_Income_Attributable,6979.89,pre-2017-2:1-split & pre-2019-5:1-split,,kontan.co.id
+BRPT,2016,FY,USD,131704000,Net_Income_Attributable,6979.89,pre-2017-2:1-split & pre-2019-5:1-split,,barito-pacific.com
+BRPT,2016,FY,USD,0.019,Basic_EPS,6979.89,pre-2017-2:1-split & pre-2019-5:1-split,,barito-pacific.com
+BRPT,2017,6M,USD,66810000,Net_Income_Attributable,6979.89,pre-2017-2:1-split & pre-2019-5:1-split (orig pre-Star Energy; restated ~78M),,kontan.co.id
+BRPT,2017,9M,USD,95600000,Net_Income_Attributable,13881.11,post-2017-2:1-split & pre-2019-5:1-split (orig pre-Star Energy),,kontan.co.id
+BRPT,2017,FY,USD,154196000,Net_Income_Attributable,13881.11,post-2017-2:1-split (restated incl Star Energy in 2018 AR),,barito-pacific.com
+BRPT,2017,FY,USD,0.002,Basic_EPS,,post-2019-5:1-split-restated (in 2019 AR),,barito-pacific.com
+BRPT,2018,3M,USD,29590000,Net_Income_Attributable,,comparative in Q1 2019 report,,cnbcindonesia.com
+BRPT,2018,6M,USD,41650000,Net_Income_Attributable,,also reported 41.64M,,cnbcindonesia.com
+BRPT,2018,9M,USD,57130000,Net_Income_Attributable,,comparative in 9M 2019 report,,cnbcindonesia.com
+BRPT,2018,FY,USD,72226000,Net_Income_Attributable,79093.32,post-2019-5:1-split-restated (incl Rights Issue II),,barito-pacific.com
+BRPT,2018,FY,USD,0.0009,Basic_EPS,79093.32,post-2019-5:1-split-restated,,barito-pacific.com
+BRPT,2019,3M,USD,5810000,Net_Income_Attributable,,comparative in Q1 2020 reported 5.62M,,cnbcindonesia.com
+BRPT,2019,6M,USD,10910000,Net_Income_Attributable,,pre-Aug-2019-5:1-split period,,kontan.co.id
+BRPT,2019,9M,USD,12470000,Net_Income_Attributable,89016.00,post-2019-5:1-split,,cnbcindonesia.com
+BRPT,2019,FY,USD,44130000,Net_Income_Attributable,89016.00,post-2019-5:1-split,,barito-pacific.com
+BRPT,2019,FY,USD,0.00049,Basic_EPS,89016.00,post-2019-5:1-split,,barito-pacific.com
+BRPT,2020,3M,USD,-2090000,Net_Income_Attributable,93561.77,post-2019-5:1-split,,cnbcindonesia.com
+BRPT,2020,6M,USD,-8880000,Net_Income_Attributable,93561.77,post-2019-5:1-split,,kontan.co.id
+BRPT,2020,9M,USD,11290000,Net_Income_Attributable,93561.77,post-2019-5:1-split,,cnbcindonesia.com
+BRPT,2020,FY,USD,36274000,Net_Income_Attributable,93561.77,post-2019-5:1-split,,barito-pacific.com
+BRPT,2020,FY,USD,0.00039,Basic_EPS,93561.77,post-2019-5:1-split,,barito-pacific.com
+TPIA,2016,3M,USD,38400000,Net_Income,3286.96,pre-2017-5:1-split & pre-2022-4:1-split (infobanknews noted 35.4M),,liputan6.com
+TPIA,2016,6M,USD,131750000,Net_Income,3286.96,pre-2017-5:1-split & pre-2022-4:1-split,,kontan.co.id
+TPIA,2016,9M,USD,216660000,Net_Income,3286.96,pre-2017-5:1-split & pre-2022-4:1-split (kbvalbury noted 216.85M),,ipotnews.com
+TPIA,2016,FY,USD,300100000,Net_Income,3286.96,pre-2017-5:1-split & pre-2022-4:1-split,,ipotnews.com
+TPIA,2016,FY,USD,0.0180,Basic_EPS,16434.81,post-2017-5:1-split-restated & pre-2022-4:1-split,,amazonaws.com
+TPIA,2017,3M,USD,107800000,Net_Income,3286.96,pre-2017-5:1-split & pre-2022-4:1-split,,liputan6.com
+TPIA,2017,6M,USD,174200000,Net_Income,3286.96,pre-2017-5:1-split & pre-2022-4:1-split,,investor.id
+TPIA,2017,9M,USD,250600000,Net_Income,3566.70,post-Aug2017-RI-II & pre-Nov2017-5:1-split & pre-2022-4:1-split,,investor.id
+TPIA,2017,FY,USD,318620000,Net_Income,17833.52,post-2017-5:1-split & pre-2022-4:1-split (ending shares; bareksa noted 319.2M),,kontan.co.id
+TPIA,2017,FY,USD,0.0186,Basic_EPS,,post-2017-5:1-split & pre-2022-4:1-split,,amazonaws.com
+TPIA,2018,3M,USD,73400000,Net_Income_Attributable,17833.52,post-2017-5:1-split & pre-2022-4:1-split (comparative in Q1 2019: 73.04M),,kontan.co.id
+TPIA,2018,6M,USD,115210000,Net_Income_Attributable,17833.52,post-2017-5:1-split & pre-2022-4:1-split (also reported 115.5M),,kontan.co.id
+TPIA,2018,9M,USD,169840000,Net_Income_Attributable,17833.52,post-2017-5:1-split & pre-2022-4:1-split (comparative in 9M 2019),,cnbcindonesia.com
+TPIA,2018,FY,USD,181650000,Net_Income_Attributable,17833.52,post-2017-5:1-split & pre-2022-4:1-split,,kontan.co.id
+TPIA,2018,FY,USD,0.0102,Basic_EPS,17833.52,post-2017-5:1-split & pre-2022-4:1-split,,idx.co.id
+TPIA,2019,3M,USD,17270000,Net_Income_Attributable,17833.52,post-2017-5:1-split & pre-2022-4:1-split,,cnbcindonesia.com
+TPIA,2019,6M,USD,32920000,Net_Income_Attributable,17833.52,post-2017-5:1-split & pre-2022-4:1-split,,kontan.co.id
+TPIA,2019,9M,USD,31450000,Net_Income_Attributable,17833.52,post-2017-5:1-split & pre-2022-4:1-split,,cnbcindonesia.com
+TPIA,2019,FY,USD,22880000,Net_Income_Attributable,17833.52,post-2017-5:1-split & pre-2022-4:1-split,,kontan.co.id
+TPIA,2019,FY,USD,0.0013,Basic_EPS,17833.52,post-2017-5:1-split & pre-2022-4:1-split,,idx.co.id
+TPIA,2020,3M,USD,-17830000,Net_Income_Attributable,17833.52,post-2017-5:1-split & pre-2022-4:1-split,,cnbcindonesia.com
+TPIA,2020,6M,USD,-29850000,Net_Income_Attributable,17833.52,post-2017-5:1-split & pre-2022-4:1-split,,idx.co.id
+TPIA,2020,9M,USD,-19730000,Net_Income_Attributable,17833.52,post-2017-5:1-split & pre-2022-4:1-split (Q3 standalone +21M),,cnbcindonesia.com
+TPIA,2020,FY,USD,51352000,Net_Income_Attributable,17833.52,post-2017-5:1-split & pre-2022-4:1-split,,chandra-asri.com
+TPIA,2020,FY,USD,0.003,Basic_EPS,17833.52,post-2017-5:1-split & pre-2022-4:1-split (post-2022-4:1-split restated: 0.0007),,chandra-asri.com
+TPIA,2021,3M,USD,85000000,Net_Income,17833.52,post-2017-5:1-split & pre-Sep2021-RI-III & pre-2022-4:1-split,,kontan.co.id
+TPIA,2021,9M,USD,165700000,Net_Income,21627.89,post-2017-5:1-split & pre-2022-4:1-split (FY21 wtd avg shares post-Sep2021 RI III; Kontan also rounded 166M),,kontan.co.id

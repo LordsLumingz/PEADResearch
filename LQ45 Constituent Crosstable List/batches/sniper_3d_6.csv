@@ -1,0 +1,58 @@
+ticker,fiscal_year,period_type,currency,value,metric_type,shares_m,split_note,release_date,source_domain
+MEDC,2016,FY,USD,184.8,ni_attributable_m_usd,,4:1 split Sep 2017; rights issue Dec 2017,,indonesia-investments.com;detik.com
+MEDC,2016,FY,USD,0.01300,basic_eps_usd,,Post-split & rights-issue adjusted AR figure,,medcoenergi.com
+MEDC,2017,3M,USD,43.05,ni_attributable_m_usd,,Pre-split (4:1 split Sep 2017),,kontan.co.id
+MEDC,2017,6M,USD,80.7,ni_attributable_m_usd,,Pre-split (80.67 in 1H18 YoY comp),,medcoenergi.com;cnbcindonesia.com
+MEDC,2017,FY,USD,127.0,ni_attributable_m_usd,,Post 4:1 split Sep 2017 + Dec 2017 rights issue (+4399.12M shares),,medcoenergi.com
+MEDC,2017,FY,USD,0.00887,basic_eps_usd,,Official AR Basic EPS,,medcoenergi.com
+MEDC,2018,3M,USD,21.63,ni_attributable_m_usd,,Post-split (~17730M-17830M shares),,dunia-energi.com;cnbcindonesia.com
+MEDC,2018,6M,USD,41.44,ni_attributable_m_usd,,Post-split,,cnbcindonesia.com;detik.com
+MEDC,2018,9M,USD,-11.1,ni_attributable_m_usd,,Post-split,,medcoenergi.com
+MEDC,2018,FY,USD,-51.3,ni_attributable_m_usd,,Post-split (rounded -51 in IR table; -73.4 restated),,medcoenergi.com;katadata.co.id
+MEDC,2018,FY,USD,-0.00290,basic_eps_usd,,Official AR Basic EPS,,medcoenergi.com
+MEDC,2019,3M,USD,28.05,ni_attributable_m_usd,,~17916M shares by end-2019,,inilah.com
+MEDC,2019,6M,USD,25.48,ni_attributable_m_usd,,25.5 in 1H20 IR comp (27.86 also cited pre-restatement),,medcoenergi.com;ajaib.co.id;dunia-energi.com
+MEDC,2019,9M,USD,19.27,ni_attributable_m_usd,,~17916M shares,,cnbcindonesia.com;kontan.co.id
+MEDC,2019,FY,USD,-27.35,ni_attributable_m_usd,17916.082,End-2019 listed shares (restated to -38.76 in FY20 AR),,medcoenergi.com;idx.co.id
+MEDC,2019,FY,USD,-0.00154,basic_eps_usd,,Official AR Basic EPS (-0.00193 restated in FY20 AR),,medcoenergi.com
+MEDC,2020,3M,USD,-19.96,ni_attributable_m_usd,,Pre-Sep 2020 rights issue (~17916M shares),,idxchannel.com;post-pro.co.id
+MEDC,2020,6M,USD,-97.3,ni_attributable_m_usd,,Pre-Sep 2020 rights issue,,medcoenergi.com;dunia-energi.com
+MEDC,2020,9M,USD,-130.0,ni_attributable_m_usd,,Post-Sep 2020 rights issue (25136.23M listed by end-2020),,scribd.com
+MEDC,2020,FY,USD,-188.97,ni_attributable_m_usd,25136.231,End-2020 listed shares (rounded -189 in IR table),,kontan.co.id;cnbcindonesia.com;medcoenergi.com
+MEDC,2020,FY,USD,-0.008267,basic_eps_usd,,Official AR Basic EPS (rounded -0.00827),,medcoenergi.com
+MDKA,2018,FY,USD,52.484129,ni_attributable_m_usd,20470.264,5:1 split Oct 2019 (wtd avg shares post-split adjusted),,merdekacopper.id
+MDKA,2018,FY,USD,0.0026,basic_eps_usd,20470.264,Post 5:1 split adjusted FS Basic EPS,,merdekacopper.id
+MDKA,2019,3M,USD,20.3,ni_attributable_m_usd,,Pre-split (5:1 split Oct 2019),,alinea.id
+MDKA,2019,6M,USD,42.25,ni_attributable_m_usd,,Pre-split (5:1 split Oct 2019),,kontan.co.id
+MDKA,2019,9M,USD,66.18,ni_attributable_m_usd,,66.19 in 9M20 YoY comp,,kontan.co.id
+MDKA,2019,FY,USD,70.827123,ni_attributable_m_usd,21401.045,Post 5:1 split wtd avg shares (total NI incl. NCI = 69.254M),,merdekacopper.id
+MDKA,2019,FY,USD,0.0033,basic_eps_usd,21401.045,Official FS Basic EPS,,merdekacopper.id
+MDKA,2020,3M,USD,14.973608,ni_attributable_m_usd,,Post 5:1 split (~21897.6M wtd avg FY20),,merdekacopper.id
+MDKA,2020,6M,USD,38.26,ni_attributable_m_usd,,NI attr. to owners (total profit incl. negative NCI = 35.42M in merdekacopper.id),,pasardana.id;swa.co.id
+MDKA,2020,9M,USD,57.19,ni_attributable_m_usd,,Post 5:1 split (~21897.6M wtd avg FY20),,kontan.co.id
+MDKA,2020,FY,USD,36.196133,ni_attributable_m_usd,21897.592,Post 5:1 split wtd avg shares (total NI incl. NCI = 28.892M),,merdekacopper.id;merdekacoppergold.com
+MDKA,2020,FY,USD,0.0017,basic_eps_usd,21897.592,Official FS Basic EPS,,merdekacopper.id
+INDY,2016,3M,USD,-4.85,ni_attributable_m_usd,5210,No split (-5.68 also cited in investing.com 1Q17 comp),,bareksa.com;investor.id
+INDY,2016,6M,USD,-19.5,ni_attributable_m_usd,5210,No split (official 1H16 Financial Highlights),,indikaenergy.co.id
+INDY,2016,9M,USD,-16.31,ni_attributable_m_usd,5210,No split,,kontan.co.id
+INDY,2016,FY,USD,-67.59,ni_attributable_m_usd,5210,No split (rounded -67.6; note -29.014M also appears in one IR summary—likely core/continuing),,dunia-energi.com;investor.id;indikaenergy.co.id
+INDY,2017,3M,USD,22.07,ni_attributable_m_usd,5210,No split (22.06 to 22.16 across sources),,investor.id;bareksa.com
+INDY,2018,6M,USD,76.3,ni_attributable_m_usd,5210,No split (from 1H19 YoY comparison),,stabilitas.id
+INDY,2018,9M,USD,112.20,ni_attributable_m_usd,5210,No split (from 9M19 YoY comparison),,kontan.co.id
+INDY,2018,FY,USD,80.067586,ni_attributable_m_usd,5210,No split (rounded 80.1),,indikaenergy.co.id;cnbcindonesia.com
+INDY,2019,3M,USD,11.7,ni_attributable_m_usd,5210,No split,,cnbcindonesia.com
+INDY,2019,6M,USD,12.7,ni_attributable_m_usd,5210,No split,,stabilitas.id
+INDY,2019,9M,USD,-8.61,ni_attributable_m_usd,5210,No split (rounded -8.6),,kumparan.com;valbury.co.id
+INDY,2020,FY,USD,-117.542428,ni_attributable_m_usd,5210,No split,,idx.co.id;kontan.co.id
+INDY,2020,FY,USD,-0.0230,basic_eps_usd,5210,No split (matches -117.54M/5210M = -0.0226),,simplywall.st
+BUMI,2015,6M,USD,-566.24,ni_attributable_m_usd,36153.808,Pre-restructuring wtd avg shares (36627.02M issued),,kontan.co.id;idx.co.id
+BUMI,2015,FY,USD,-1920.0,ni_attributable_m_usd,36153.808,NI attr. to owners (total net loss incl. NCI = -2185.480M); audited FY15 filed Oct 2016,,cnnindonesia.com;bareksa.com;idx.co.id
+BUMI,2016,3M,USD,40.38,ni_attributable_m_usd,36153.808,As originally filed (restated to 22.47 in 1Q17 YoY comp in cnnindonesia.com),,detik.com;cnnindonesia.com
+BUMI,2016,9M,USD,73.0,ni_attributable_m_usd,36153.808,Pre-restructuring wtd avg shares,,bareksa.com;idx.co.id
+BUMI,2016,FY,USD,120.3,ni_attributable_m_usd,36153.808,Comparative FY16 in FY17 IDX AR (initial pre-restatement press cited 67.6-100.6),,idx.co.id
+BUMI,2017,3M,USD,88.04,ni_attributable_m_usd,,Pre-conversion (~36153.8M before mid-2017 debt-to-equity PMTHMETD/OWK),,cnnindonesia.com;detik.com
+BUMI,2017,6M,USD,162.25,ni_attributable_m_usd,,Confirmed 162.3 in 1H18 IDX Public Expose,,dunia-energi.com;idx.co.id
+BUMI,2017,9M,USD,263.8,ni_attributable_m_usd,,Post-conversion equity turned positive,,bareksa.com
+BUMI,2017,FY,USD,242.746183,ni_attributable_m_usd,65376.557,Wtd avg shares after PMTHMETD/OWK debt conversion,,idx.co.id;scribd.com
+BUMI,2018,3M,USD,90.15,ni_attributable_m_usd,65376.557,Post-conversion shares,,cnbcindonesia.com;idx.co.id
+BUMI,2018,6M,USD,151.6,ni_attributable_m_usd,65376.557,NI attr. to owners (total profit incl. NCI = 267.6M); 1H18 IDX Public Expose,,idx.co.id

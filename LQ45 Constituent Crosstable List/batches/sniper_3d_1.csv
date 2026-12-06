@@ -1,0 +1,38 @@
+ticker,fiscal_year,period_type,currency,value,metric_type,shares_m,split_note,release_date,source_domain
+SCMA,2016,6M,IDR,837000000000,ni_attributable,14621.37,pre-split (5:1 split Oct 2021; FY16 wavg shares 14621.3674M),,bareksa.com;scm.co.id
+SCMA,2016,FY,IDR,101.55,basic_eps,14621.37,pre-split (5:1 split Oct 2021; NI attributable Rp1484.76B),,scm.co.id
+AKRA,2016,3M,IDR,255000000000,ni_attributable,,pre-split (5:1 split Jan 2022),2016-04-26,akr.co.id
+AKRA,2016,6M,IDR,586000000000,ni_attributable,,pre-split (5:1 split Jan 2022; Q2 standalone Rp330B),,akr.co.id;suara.com
+AKRA,2014,3M,IDR,180300000000,ni_attributable,3913.64,pre-split (5:1 split Jan 2022; YE2014 issued shares 3913.638M),,akr.co.id
+AKRA,2014,6M,IDR,96.45,basic_eps,3913.64,pre-split (5:1 split Jan 2022; NI attributable Rp375.96B/Rp376.0B),,akr.co.id;kontan.co.id
+AKRA,2014,9M,IDR,579000000000,ni_attributable,3913.64,pre-split (5:1 split Jan 2022),,kontan.co.id;akr.co.id
+AKRA,2014,FY,IDR,207.79,basic_eps,3913.64,pre-split (5:1 split Jan 2022; NI attributable Rp810.09B; detik quotes 207.2),,akr.co.id;cnnindonesia.com
+WIKA,2014,3M,IDR,167510000000,ni_attributable,6149.23,pre-rights-issue (6149.225M shares),,kontan.co.id;wika.co.id
+WIKA,2014,6M,IDR,282650000000,ni_attributable,6149.23,pre-rights-issue,,detik.com;wika.co.id
+WIKA,2014,9M,IDR,400710000000,ni_attributable,6149.23,pre-rights-issue,,aktual.com;wika.co.id
+WIKA,2014,FY,IDR,615180000000,ni_attributable,6149.23,pre-rights-issue (FY15 comp restated Rp608.1B; Basic EPS Rp99.06-100.19),,bareksa.com;wika.co.id
+WIKA,2015,3M,IDR,61510000000,ni_attributable,6149.23,pre-rights-issue,,marketeers.com;wika.co.id
+WIKA,2015,6M,IDR,200490000000,ni_attributable,6149.23,pre-rights-issue,,detik.com;wika.co.id
+WIKA,2015,9M,IDR,420900000000,ni_attributable,6149.23,pre-rights-issue,,investor.id;wika.co.id
+WIKA,2015,FY,IDR,101.81,basic_eps,6149.23,pre-rights-issue (NI attributable Rp625.04B),,liputan6.com;wika.co.id
+PTPP,2014,3M,IDR,61430000000,ni_attributable,4842.44,pre-Dec2016-rights-issue (secondary blog source - verify),,blogspot.com;ptpp.co.id
+PTPP,2014,6M,IDR,146700000000,ni_attributable,4842.44,pre-Dec2016-rights-issue,,antaranews.com;ptpp.co.id
+PTPP,2014,9M,IDR,290170000000,ni_attributable,4842.44,pre-Dec2016-rights-issue,,investor.id;ptpp.co.id
+PTPP,2014,FY,IDR,110,basic_eps,4842.44,pre-Dec2016-rights-issue (NI attributable Rp532B),,bareksa.com;ptpp.co.id
+PTPP,2016,6M,IDR,355340000000,ni_attributable,4842.44,pre-Dec2016-rights-issue,,detik.com;ptpp.co.id
+PTPP,2016,9M,IDR,567000000000,ni_attributable,4842.44,pre-Dec2016-rights-issue (post-Dec2016 shares 6199.90M),,swa.co.id;aktual.com;ptpp.co.id
+BMTR,2016,3M,IDR,15.1,basic_eps,,no split (NI attributable Rp212.82B on uir.ac.id),,bareksa.com
+BMTR,2016,6M,IDR,42.6,basic_eps,,no split (NI attributable Rp601.55B),,scribd.com
+BMTR,2016,9M,IDR,51.89,basic_eps,,no split (NI attributable Rp736.8B on okezone.com/kontan.co.id),,ipotnews.com
+BKSL,2016,9M,IDR,117000000000,ni_attributable,34536.60,no split (wavg shares 34536.596M),,kompas.com;liputan6.com;idx.co.id
+BKSL,2016,FY,IDR,16.34,basic_eps,34536.60,no split (NI attributable Rp564.302B),,scribd.com;indopremier.com;idx.co.id
+ITMG,2016,9M,USD,70000000,ni_attributable,1107.99,no split (3Q16 standalone USD 33M; wavg shares 1107.991M),,itmg.co.id
+ITMG,2016,FY,USD,0.12,basic_eps,1107.99,no split (NI attributable USD 130.709M; wavg shares 1107.991M),,itmg.co.id
+ESSA,2021,3M,USD,6400000,ni_attributable,14300.00,no split (Q1-Q3 wavg shares 14300.0M),,kontan.co.id;digitaloceanspaces.com
+ESSA,2021,6M,USD,-10720000,ni_attributable,14300.00,no split (net loss attributable to parent),,kontan.co.id;digitaloceanspaces.com
+ESSA,2021,9M,USD,7700000,ni_attributable,14300.00,no split,,marketnews.id;digitaloceanspaces.com
+ESSA,2021,FY,USD,13969192,ni_attributable,15660.89,no split (Q4/FY wavg shares 15660.887M; idx.co.id also cites FY21 Basic EPS USD 0.002033 - check basis),,digitaloceanspaces.com;cnbcindonesia.com;idx.co.id
+HRUM,2020,3M,USD,0.0079,basic_eps,2534.68,pre-split (5:1 split 2022; wavg shares 2534.677M; total profit USD 22.111M),,harumenergy.com
+HRUM,2020,6M,USD,21900000,ni_attributable,2534.68,pre-split (5:1 split 2022; total profit USD 23.9M, NCI USD 1.9M),,idx.co.id;harumenergy.com
+HRUM,2020,9M,USD,25730000,ni_attributable,2534.68,pre-split (5:1 split 2022),,investor.id;indopremier.com;harumenergy.com
+HRUM,2020,FY,USD,0.02328,basic_eps,2534.68,pre-split (5:1 split 2022; NI attributable USD 59.004M; emitennews quotes 0.0238),,kontan.co.id;harumenergy.com

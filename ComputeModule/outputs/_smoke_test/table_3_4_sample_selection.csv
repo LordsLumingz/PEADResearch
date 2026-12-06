@@ -1,0 +1,6 @@
+Step,Criterion,Firm_quarters
+1,LQ45 constituent firm-quarters (Q1 2016 - Q4 2025),1800
+2,Less: financial-sector firm-quarters,-400
+3,Less: firm-quarters without 8 consecutive quarters of statements,0
+4,"Less: firm-quarters without trading data for CAR(-1,+61)",0
+5,Final sample,1400

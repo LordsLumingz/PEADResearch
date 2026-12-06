@@ -1,0 +1,1081 @@
+ticker,review_period,effective_start,effective_end,sector,is_financial
+AALI,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+ADHI,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+ADRO,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+AKRA,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+ANTM,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+ASII,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+ASRI,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+BBCA,2016-Feb-Jul,2016-02-01,2016-07-31,Financials - Bank,True
+BBNI,2016-Feb-Jul,2016-02-01,2016-07-31,Financials - Bank,True
+BBRI,2016-Feb-Jul,2016-02-01,2016-07-31,Financials - Bank,True
+BBTN,2016-Feb-Jul,2016-02-01,2016-07-31,Financials - Bank,True
+BMRI,2016-Feb-Jul,2016-02-01,2016-07-31,Financials - Bank,True
+BMTR,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+BSDE,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+CPIN,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+GGRM,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+HMSP,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+ICBP,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+INCO,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+INDF,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+INTP,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+JSMR,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+KLBF,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+LPKR,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+LPPF,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+LSIP,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+MNCN,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+MPPA,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+MYRX,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+PGAS,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+PTBA,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+PTPP,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+PWON,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+SCMA,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+SILO,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+SMGR,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+SMRA,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+SRIL,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+SSMS,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+TBIG,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+TLKM,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+UNTR,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+UNVR,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+WIKA,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+WSKT,2016-Feb-Jul,2016-02-01,2016-07-31,Non-Financial,False
+AALI,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+ADHI,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+ADRO,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+AKRA,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+ANTM,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+ASII,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+ASRI,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+BBCA,2016-Aug-Jan2017,2016-08-01,2017-01-31,Financials - Bank,True
+BBNI,2016-Aug-Jan2017,2016-08-01,2017-01-31,Financials - Bank,True
+BBRI,2016-Aug-Jan2017,2016-08-01,2017-01-31,Financials - Bank,True
+BBTN,2016-Aug-Jan2017,2016-08-01,2017-01-31,Financials - Bank,True
+BMRI,2016-Aug-Jan2017,2016-08-01,2017-01-31,Financials - Bank,True
+BMTR,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+BSDE,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+CPIN,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+ELSA,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+GGRM,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+HMSP,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+ICBP,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+INCO,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+INDF,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+INTP,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+JSMR,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+KLBF,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+LPKR,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+LPPF,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+LSIP,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+MNCN,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+MPPA,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+MYRX,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+PGAS,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+PTBA,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+PTPP,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+PWON,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+SCMA,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+SILO,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+SMGR,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+SMRA,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+SRIL,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+SSMS,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+TLKM,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+UNTR,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+UNVR,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+WIKA,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+WSKT,2016-Aug-Jan2017,2016-08-01,2017-01-31,Non-Financial,False
+AALI,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+ADHI,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+ADRO,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+AKRA,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+ANTM,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+ASII,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+ASRI,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+BBCA,2017-Feb-Jul,2017-02-01,2017-07-31,Financials - Bank,True
+BBNI,2017-Feb-Jul,2017-02-01,2017-07-31,Financials - Bank,True
+BBRI,2017-Feb-Jul,2017-02-01,2017-07-31,Financials - Bank,True
+BBTN,2017-Feb-Jul,2017-02-01,2017-07-31,Financials - Bank,True
+BMRI,2017-Feb-Jul,2017-02-01,2017-07-31,Financials - Bank,True
+BSDE,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+BUMI,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+CPIN,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+ELSA,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+EXCL,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+GGRM,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+HMSP,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+ICBP,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+INCO,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+INDF,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+INTP,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+JSMR,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+KLBF,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+LPKR,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+LPPF,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+LSIP,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+MNCN,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+MYRX,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+PGAS,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+PPRO,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+PTBA,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+PTPP,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+PWON,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+SCMA,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+SMGR,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+SMRA,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+SRIL,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+SSMS,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+TLKM,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+UNTR,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+UNVR,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+WIKA,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+WSKT,2017-Feb-Jul,2017-02-01,2017-07-31,Non-Financial,False
+AALI,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+ADHI,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+ADRO,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+AKRA,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+ANTM,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+ASII,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+BBCA,2017-Aug-Jan2018,2017-08-01,2018-01-31,Financials - Bank,True
+BBNI,2017-Aug-Jan2018,2017-08-01,2018-01-31,Financials - Bank,True
+BBRI,2017-Aug-Jan2018,2017-08-01,2018-01-31,Financials - Bank,True
+BBTN,2017-Aug-Jan2018,2017-08-01,2018-01-31,Financials - Bank,True
+BJBR,2017-Aug-Jan2018,2017-08-01,2018-01-31,Financials - Bank,True
+BMRI,2017-Aug-Jan2018,2017-08-01,2018-01-31,Financials - Bank,True
+BMTR,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+BRPT,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+BSDE,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+BUMI,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+EXCL,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+GGRM,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+HMSP,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+ICBP,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+INCO,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+INDF,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+INTP,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+JSMR,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+KLBF,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+LPKR,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+LPPF,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+LSIP,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+MNCN,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+MYRX,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+PGAS,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+PPRO,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+PTBA,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+PTPP,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+PWON,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+SCMA,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+SMGR,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+SMRA,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+SRIL,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+SSMS,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+TLKM,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+UNTR,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+UNVR,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+WIKA,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+WSKT,2017-Aug-Jan2018,2017-08-01,2018-01-31,Non-Financial,False
+ADHI,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+ADRO,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+AKRA,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+ANTM,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+ASII,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+BBCA,2018-Feb-Jul,2018-02-01,2018-07-31,Financials - Bank,True
+BBNI,2018-Feb-Jul,2018-02-01,2018-07-31,Financials - Bank,True
+BBRI,2018-Feb-Jul,2018-02-01,2018-07-31,Financials - Bank,True
+BBTN,2018-Feb-Jul,2018-02-01,2018-07-31,Financials - Bank,True
+BJBR,2018-Feb-Jul,2018-02-01,2018-07-31,Financials - Bank,True
+BMRI,2018-Feb-Jul,2018-02-01,2018-07-31,Financials - Bank,True
+BMTR,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+BRPT,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+BSDE,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+BUMI,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+EXCL,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+GGRM,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+HMSP,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+ICBP,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+INCO,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+INDF,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+INDY,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+INTP,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+JSMR,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+KLBF,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+LPKR,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+LPPF,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+MNCN,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+MYRX,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+PGAS,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+PTBA,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+PTPP,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+PWON,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+SCMA,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+SMGR,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+SRIL,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+SSMS,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+TLKM,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+TPIA,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+TRAM,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+UNTR,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+UNVR,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+WIKA,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+WSBP,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+WSKT,2018-Feb-Jul,2018-02-01,2018-07-31,Non-Financial,False
+ADHI,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+ADRO,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+AKRA,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+ANTM,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+ASII,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+BBCA,2018-Aug-Jan2019,2018-08-01,2019-01-31,Financials - Bank,True
+BBNI,2018-Aug-Jan2019,2018-08-01,2019-01-31,Financials - Bank,True
+BBRI,2018-Aug-Jan2019,2018-08-01,2019-01-31,Financials - Bank,True
+BBTN,2018-Aug-Jan2019,2018-08-01,2019-01-31,Financials - Bank,True
+BJBR,2018-Aug-Jan2019,2018-08-01,2019-01-31,Financials - Bank,True
+BKSL,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+BMRI,2018-Aug-Jan2019,2018-08-01,2019-01-31,Financials - Bank,True
+BRPT,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+BSDE,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+ELSA,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+EXCL,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+GGRM,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+HMSP,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+ICBP,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+INCO,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+INDF,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+INDY,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+INKP,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+INTP,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+ITMG,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+JSMR,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+KLBF,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+LPKR,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+LPPF,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+MEDC,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+MNCN,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+PGAS,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+PTBA,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+PTPP,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+SCMA,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+SMGR,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+SRIL,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+SSMS,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+TLKM,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+TPIA,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+UNTR,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+UNVR,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+WIKA,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+WSBP,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+WSKT,2018-Aug-Jan2019,2018-08-01,2019-01-31,Non-Financial,False
+ADHI,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+ADRO,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+AKRA,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+ANTM,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+ASII,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+BBCA,2019-Feb-Jul,2019-02-01,2019-07-31,Financials - Bank,True
+BBNI,2019-Feb-Jul,2019-02-01,2019-07-31,Financials - Bank,True
+BBRI,2019-Feb-Jul,2019-02-01,2019-07-31,Financials - Bank,True
+BBTN,2019-Feb-Jul,2019-02-01,2019-07-31,Financials - Bank,True
+BMRI,2019-Feb-Jul,2019-02-01,2019-07-31,Financials - Bank,True
+BRPT,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+BSDE,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+CPIN,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+ELSA,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+ERAA,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+EXCL,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+GGRM,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+HMSP,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+ICBP,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+INCO,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+INDF,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+INDY,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+INKP,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+INTP,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+ITMG,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+JSMR,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+KLBF,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+LPPF,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+MEDC,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+MNCN,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+PGAS,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+PTBA,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+PTPP,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+PWON,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+SCMA,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+SMGR,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+SRIL,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+TKIM,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+TLKM,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+TPIA,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+UNTR,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+UNVR,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+WIKA,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+WSBP,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+WSKT,2019-Feb-Jul,2019-02-01,2019-07-31,Non-Financial,False
+ADRO,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+AKRA,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+ANTM,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+ASII,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+BBCA,2019-Aug-Jan2020,2019-08-01,2020-01-31,Financials - Bank,True
+BBNI,2019-Aug-Jan2020,2019-08-01,2020-01-31,Financials - Bank,True
+BBRI,2019-Aug-Jan2020,2019-08-01,2020-01-31,Financials - Bank,True
+BBTN,2019-Aug-Jan2020,2019-08-01,2020-01-31,Financials - Bank,True
+BMRI,2019-Aug-Jan2020,2019-08-01,2020-01-31,Financials - Bank,True
+BRPT,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+BSDE,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+BTPS,2019-Aug-Jan2020,2019-08-01,2020-01-31,Financials - Bank,True
+CPIN,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+CTRA,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+ERAA,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+EXCL,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+GGRM,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+HMSP,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+ICBP,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+INCO,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+INDF,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+INDY,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+INKP,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+INTP,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+ITMG,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+JPFA,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+JSMR,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+KLBF,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+LPPF,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+MEDC,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+MNCN,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+PGAS,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+PTBA,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+PTPP,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+PWON,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+SCMA,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+SMGR,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+SRIL,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+TKIM,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+TLKM,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+TPIA,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+UNTR,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+UNVR,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+WIKA,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+WSKT,2019-Aug-Jan2020,2019-08-01,2020-01-31,Non-Financial,False
+ACES,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+ADRO,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+AKRA,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+ANTM,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+ASII,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+BBCA,2020-Feb-Jul,2020-02-01,2020-07-31,Financials - Bank,True
+BBNI,2020-Feb-Jul,2020-02-01,2020-07-31,Financials - Bank,True
+BBRI,2020-Feb-Jul,2020-02-01,2020-07-31,Financials - Bank,True
+BBTN,2020-Feb-Jul,2020-02-01,2020-07-31,Financials - Bank,True
+BMRI,2020-Feb-Jul,2020-02-01,2020-07-31,Financials - Bank,True
+BRPT,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+BSDE,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+BTPS,2020-Feb-Jul,2020-02-01,2020-07-31,Financials - Bank,True
+CPIN,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+CTRA,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+ERAA,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+EXCL,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+GGRM,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+HMSP,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+ICBP,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+INCO,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+INDF,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+INKP,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+INTP,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+ITMG,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+JPFA,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+JSMR,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+KLBF,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+LPPF,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+MNCN,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+PGAS,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+PTBA,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+PTPP,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+PWON,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+SCMA,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+SMGR,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+SRIL,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+TBIG,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+TKIM,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+TLKM,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+TOWR,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+UNTR,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+UNVR,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+WIKA,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+WSKT,2020-Feb-Jul,2020-02-01,2020-07-31,Non-Financial,False
+ACES,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+ADRO,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+AKRA,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+ANTM,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+ASII,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+BBCA,2020-Aug-Jan2021,2020-08-03,2021-01-31,Financials - Bank,True
+BBNI,2020-Aug-Jan2021,2020-08-03,2021-01-31,Financials - Bank,True
+BBRI,2020-Aug-Jan2021,2020-08-03,2021-01-31,Financials - Bank,True
+BBTN,2020-Aug-Jan2021,2020-08-03,2021-01-31,Financials - Bank,True
+BMRI,2020-Aug-Jan2021,2020-08-03,2021-01-31,Financials - Bank,True
+BSDE,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+BTPS,2020-Aug-Jan2021,2020-08-03,2021-01-31,Financials - Bank,True
+CPIN,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+CTRA,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+ERAA,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+EXCL,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+GGRM,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+HMSP,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+ICBP,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+INCO,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+INDF,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+INKP,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+INTP,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+ITMG,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+JPFA,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+JSMR,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+KLBF,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+MDKA,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+MIKA,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+MNCN,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+PGAS,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+PTBA,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+PTPP,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+PWON,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+SCMA,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+SMGR,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+SMRA,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+SRIL,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+TBIG,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+TKIM,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+TLKM,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+TOWR,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+UNTR,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+UNVR,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+WIKA,2020-Aug-Jan2021,2020-08-03,2021-01-31,Non-Financial,False
+ACES,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+ADRO,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+AKRA,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+ANTM,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+ASII,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+BBCA,2021-Feb-Jul,2021-02-01,2021-07-31,Financials - Bank,True
+BBNI,2021-Feb-Jul,2021-02-01,2021-07-31,Financials - Bank,True
+BBRI,2021-Feb-Jul,2021-02-01,2021-07-31,Financials - Bank,True
+BBTN,2021-Feb-Jul,2021-02-01,2021-07-31,Financials - Bank,True
+BMRI,2021-Feb-Jul,2021-02-01,2021-07-31,Financials - Bank,True
+BSDE,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+BTPS,2021-Feb-Jul,2021-02-01,2021-07-31,Financials - Bank,True
+CPIN,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+CTRA,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+ERAA,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+EXCL,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+GGRM,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+HMSP,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+ICBP,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+INCO,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+INDF,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+INKP,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+INTP,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+ITMG,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+JPFA,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+JSMR,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+KLBF,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+MDKA,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+MEDC,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+MIKA,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+MNCN,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+PGAS,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+PTBA,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+PTPP,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+PWON,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+SMGR,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+SMRA,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+TBIG,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+TKIM,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+TLKM,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+TOWR,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+TPIA,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+UNTR,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+UNVR,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+WIKA,2021-Feb-Jul,2021-02-01,2021-07-31,Non-Financial,False
+ACES,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+ADRO,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+AKRA,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+ANTM,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+ASII,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+BBCA,2021-Aug-Jan2022,2021-08-02,2022-01-31,Financials - Bank,True
+BBNI,2021-Aug-Jan2022,2021-08-02,2022-01-31,Financials - Bank,True
+BBRI,2021-Aug-Jan2022,2021-08-02,2022-01-31,Financials - Bank,True
+BBTN,2021-Aug-Jan2022,2021-08-02,2022-01-31,Financials - Bank,True
+BMRI,2021-Aug-Jan2022,2021-08-02,2022-01-31,Financials - Bank,True
+BRPT,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+BSDE,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+CPIN,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+ERAA,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+EXCL,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+GGRM,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+HMSP,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+ICBP,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+INCO,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+INDF,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+INKP,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+INTP,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+ITMG,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+JPFA,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+JSMR,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+KLBF,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+MDKA,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+MEDC,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+MIKA,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+MNCN,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+PGAS,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+PTBA,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+PTPP,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+PWON,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+SMGR,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+SMRA,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+TBIG,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+TINS,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+TKIM,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+TLKM,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+TOWR,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+TPIA,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+UNTR,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+UNVR,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+WIKA,2021-Aug-Jan2022,2021-08-02,2022-01-31,Non-Financial,False
+ADRO,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+AMRT,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+ANTM,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+ASII,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+BBCA,2022-Feb-Jul,2022-02-01,2022-07-31,Financials - Bank,True
+BBNI,2022-Feb-Jul,2022-02-01,2022-07-31,Financials - Bank,True
+BBRI,2022-Feb-Jul,2022-02-01,2022-07-31,Financials - Bank,True
+BBTN,2022-Feb-Jul,2022-02-01,2022-07-31,Financials - Bank,True
+BFIN,2022-Feb-Jul,2022-02-01,2022-07-31,Financials - Financing Service,True
+BMRI,2022-Feb-Jul,2022-02-01,2022-07-31,Financials - Bank,True
+BRPT,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+BUKA,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+CPIN,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+EMTK,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+ERAA,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+EXCL,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+GGRM,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+HMSP,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+HRUM,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+ICBP,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+INCO,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+INDF,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+INKP,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+INTP,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+ITMG,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+JPFA,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+KLBF,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+MDKA,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+MEDC,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+MIKA,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+MNCN,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+PGAS,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+PTBA,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+PTPP,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+SMGR,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+TBIG,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+TINS,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+TKIM,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+TLKM,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+TOWR,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+TPIA,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+UNTR,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+UNVR,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+WIKA,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+WSKT,2022-Feb-Jul,2022-02-01,2022-07-31,Non-Financial,False
+ADRO,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+AMRT,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+ANTM,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+ARTO,2022-Aug-Jan2023,2022-08-01,2023-01-31,Financials - Bank,True
+ASII,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+BBCA,2022-Aug-Jan2023,2022-08-01,2023-01-31,Financials - Bank,True
+BBNI,2022-Aug-Jan2023,2022-08-01,2023-01-31,Financials - Bank,True
+BBRI,2022-Aug-Jan2023,2022-08-01,2023-01-31,Financials - Bank,True
+BBTN,2022-Aug-Jan2023,2022-08-01,2023-01-31,Financials - Bank,True
+BFIN,2022-Aug-Jan2023,2022-08-01,2023-01-31,Financials - Financing Service,True
+BMRI,2022-Aug-Jan2023,2022-08-01,2023-01-31,Financials - Bank,True
+BRIS,2022-Aug-Jan2023,2022-08-01,2023-01-31,Financials - Bank,True
+BRPT,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+BUKA,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+CPIN,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+EMTK,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+ERAA,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+EXCL,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+GOTO,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+HMSP,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+HRUM,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+ICBP,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+INCO,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+INDF,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+INDY,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+INKP,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+INTP,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+ITMG,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+JPFA,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+KLBF,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+MDKA,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+MEDC,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+MIKA,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+MNCN,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+PGAS,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+PTBA,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+SMGR,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+TBIG,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+TINS,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+TLKM,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+TOWR,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+TPIA,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+UNTR,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+UNVR,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+WIKA,2022-Aug-Jan2023,2022-08-01,2023-01-31,Non-Financial,False
+ACES,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+ADRO,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+AKRA,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+AMRT,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+ANTM,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+ARTO,2023-Feb-Jul,2023-02-01,2023-07-31,Financials - Bank,True
+ASII,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+BBCA,2023-Feb-Jul,2023-02-01,2023-07-31,Financials - Bank,True
+BBNI,2023-Feb-Jul,2023-02-01,2023-07-31,Financials - Bank,True
+BBRI,2023-Feb-Jul,2023-02-01,2023-07-31,Financials - Bank,True
+BBTN,2023-Feb-Jul,2023-02-01,2023-07-31,Financials - Bank,True
+BMRI,2023-Feb-Jul,2023-02-01,2023-07-31,Financials - Bank,True
+BRIS,2023-Feb-Jul,2023-02-01,2023-07-31,Financials - Bank,True
+BRPT,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+BUKA,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+CPIN,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+EMTK,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+ESSA,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+EXCL,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+GOTO,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+HRUM,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+ICBP,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+INCO,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+INDF,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+INDY,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+INKP,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+INTP,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+ITMG,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+JPFA,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+KLBF,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+MDKA,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+MEDC,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+PGAS,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+PTBA,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+SCMA,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+SIDO,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+SMGR,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+SRTG,2023-Feb-Jul,2023-02-01,2023-07-31,Financials - Holding & Investment,True
+TBIG,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+TINS,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+TLKM,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+TOWR,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+TPIA,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+UNTR,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+UNVR,2023-Feb-Jul,2023-02-01,2023-07-31,Non-Financial,False
+ACES,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+ADRO,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+AKRA,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+AMRT,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+ANTM,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+ARTO,2023-Aug-Jan2024,2023-08-01,2024-01-31,Financials - Bank,True
+ASII,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+BBCA,2023-Aug-Jan2024,2023-08-01,2024-01-31,Financials - Bank,True
+BBNI,2023-Aug-Jan2024,2023-08-01,2024-01-31,Financials - Bank,True
+BBRI,2023-Aug-Jan2024,2023-08-01,2024-01-31,Financials - Bank,True
+BBTN,2023-Aug-Jan2024,2023-08-01,2024-01-31,Financials - Bank,True
+BMRI,2023-Aug-Jan2024,2023-08-01,2024-01-31,Financials - Bank,True
+BRIS,2023-Aug-Jan2024,2023-08-01,2024-01-31,Financials - Bank,True
+BRPT,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+BUKA,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+CPIN,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+EMTK,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+ESSA,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+EXCL,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+GGRM,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+GOTO,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+HRUM,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+ICBP,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+INCO,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+INDF,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+INDY,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+INKP,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+INTP,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+ITMG,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+KLBF,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+MAPI,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+MDKA,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+MEDC,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+PGAS,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+PTBA,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+SCMA,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+SIDO,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+SMGR,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+SRTG,2023-Aug-Jan2024,2023-08-01,2024-01-31,Financials - Holding & Investment,True
+TBIG,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+TLKM,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+TOWR,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+TPIA,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+UNTR,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+UNVR,2023-Aug-Jan2024,2023-08-01,2024-01-31,Non-Financial,False
+ACES,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+ADRO,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+AKRA,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+AMRT,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+ANTM,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+ARTO,2024-Feb-Apr,2024-02-01,2024-04-30,Financials - Bank,True
+ASII,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+BBCA,2024-Feb-Apr,2024-02-01,2024-04-30,Financials - Bank,True
+BBNI,2024-Feb-Apr,2024-02-01,2024-04-30,Financials - Bank,True
+BBRI,2024-Feb-Apr,2024-02-01,2024-04-30,Financials - Bank,True
+BBTN,2024-Feb-Apr,2024-02-01,2024-04-30,Financials - Bank,True
+BMRI,2024-Feb-Apr,2024-02-01,2024-04-30,Financials - Bank,True
+BRIS,2024-Feb-Apr,2024-02-01,2024-04-30,Financials - Bank,True
+BRPT,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+BUKA,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+CPIN,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+EMTK,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+ESSA,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+EXCL,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+GGRM,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+GOTO,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+HRUM,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+ICBP,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+INCO,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+INDF,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+INKP,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+INTP,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+ITMG,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+KLBF,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+MAPI,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+MBMA,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+MDKA,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+MEDC,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+MTEL,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+PGAS,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+PGEO,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+PTBA,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+PTMP,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+SIDO,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+SMGR,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+SRTG,2024-Feb-Apr,2024-02-01,2024-04-30,Financials - Holding & Investment,True
+TLKM,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+TOWR,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+UNTR,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+UNVR,2024-Feb-Apr,2024-02-01,2024-04-30,Non-Financial,False
+ACES,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+ADRO,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+AKRA,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+AMMN,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+AMRT,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+ANTM,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+ARTO,2024-May-Jul,2024-05-02,2024-07-31,Financials - Bank,True
+ASII,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+BBCA,2024-May-Jul,2024-05-02,2024-07-31,Financials - Bank,True
+BBNI,2024-May-Jul,2024-05-02,2024-07-31,Financials - Bank,True
+BBRI,2024-May-Jul,2024-05-02,2024-07-31,Financials - Bank,True
+BBTN,2024-May-Jul,2024-05-02,2024-07-31,Financials - Bank,True
+BMRI,2024-May-Jul,2024-05-02,2024-07-31,Financials - Bank,True
+BRIS,2024-May-Jul,2024-05-02,2024-07-31,Financials - Bank,True
+BRPT,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+BUKA,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+CPIN,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+ESSA,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+EXCL,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+GGRM,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+GOTO,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+HRUM,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+ICBP,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+INCO,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+INDF,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+INKP,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+INTP,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+ISAT,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+ITMG,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+KLBF,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+MAPI,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+MBMA,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+MDKA,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+MEDC,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+MTEL,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+PGAS,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+PGEO,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+PTBA,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+SIDO,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+SMGR,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+SRTG,2024-May-Jul,2024-05-02,2024-07-31,Financials - Holding & Investment,True
+TLKM,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+TOWR,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+UNTR,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+UNVR,2024-May-Jul,2024-05-02,2024-07-31,Non-Financial,False
+ACES,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+ADRO,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+AKRA,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+AMMN,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+AMRT,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+ANTM,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+ARTO,2024-Aug-Oct,2024-08-01,2024-10-31,Financials - Bank,True
+ASII,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+BBCA,2024-Aug-Oct,2024-08-01,2024-10-31,Financials - Bank,True
+BBNI,2024-Aug-Oct,2024-08-01,2024-10-31,Financials - Bank,True
+BBRI,2024-Aug-Oct,2024-08-01,2024-10-31,Financials - Bank,True
+BBTN,2024-Aug-Oct,2024-08-01,2024-10-31,Financials - Bank,True
+BMRI,2024-Aug-Oct,2024-08-01,2024-10-31,Financials - Bank,True
+BRIS,2024-Aug-Oct,2024-08-01,2024-10-31,Financials - Bank,True
+BRPT,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+BUKA,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+CPIN,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+ESSA,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+EXCL,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+GGRM,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+GOTO,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+HRUM,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+ICBP,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+INCO,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+INDF,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+INKP,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+INTP,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+ISAT,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+ITMG,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+JSMR,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+KLBF,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+MAPI,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+MBMA,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+MDKA,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+MEDC,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+MTEL,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+PGAS,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+PGEO,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+PTBA,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+SIDO,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+SMGR,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+TLKM,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+TOWR,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+UNTR,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+UNVR,2024-Aug-Oct,2024-08-01,2024-10-31,Non-Financial,False
+ACES,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+ADMR,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+ADRO,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+AKRA,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+AMMN,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+AMRT,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+ANTM,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+ARTO,2024-Nov-Jan2025,2024-11-01,2025-01-31,Financials - Bank,True
+ASII,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+BBCA,2024-Nov-Jan2025,2024-11-01,2025-01-31,Financials - Bank,True
+BBNI,2024-Nov-Jan2025,2024-11-01,2025-01-31,Financials - Bank,True
+BBRI,2024-Nov-Jan2025,2024-11-01,2025-01-31,Financials - Bank,True
+BBTN,2024-Nov-Jan2025,2024-11-01,2025-01-31,Financials - Bank,True
+BMRI,2024-Nov-Jan2025,2024-11-01,2025-01-31,Financials - Bank,True
+BRIS,2024-Nov-Jan2025,2024-11-01,2025-01-31,Financials - Bank,True
+BRPT,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+BUKA,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+CPIN,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+ESSA,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+EXCL,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+GOTO,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+ICBP,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+INCO,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+INDF,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+INKP,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+INTP,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+ISAT,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+ITMG,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+JSMR,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+KLBF,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+MAPI,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+MBMA,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+MDKA,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+MEDC,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+MTEL,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+PGAS,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+PGEO,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+PTBA,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+SIDO,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+SMGR,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+SMRA,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+TLKM,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+TOWR,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+UNTR,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+UNVR,2024-Nov-Jan2025,2024-11-01,2025-01-31,Non-Financial,False
+ACES,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+ADMR,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+ADRO,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+AKRA,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+AMMN,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+AMRT,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+ANTM,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+ARTO,2025-Feb-Apr,2025-02-03,2025-04-30,Financials - Bank,True
+ASII,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+BBCA,2025-Feb-Apr,2025-02-03,2025-04-30,Financials - Bank,True
+BBNI,2025-Feb-Apr,2025-02-03,2025-04-30,Financials - Bank,True
+BBRI,2025-Feb-Apr,2025-02-03,2025-04-30,Financials - Bank,True
+BBTN,2025-Feb-Apr,2025-02-03,2025-04-30,Financials - Bank,True
+BMRI,2025-Feb-Apr,2025-02-03,2025-04-30,Financials - Bank,True
+BRIS,2025-Feb-Apr,2025-02-03,2025-04-30,Financials - Bank,True
+BRPT,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+CPIN,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+CTRA,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+ESSA,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+EXCL,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+GOTO,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+ICBP,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+INCO,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+INDF,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+INKP,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+ISAT,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+ITMG,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+JPFA,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+JSMR,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+KLBF,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+MAPA,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+MAPI,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+MBMA,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+MDKA,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+MEDC,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+PGAS,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+PGEO,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+PTBA,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+SIDO,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+SMGR,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+SMRA,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+TLKM,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+TOWR,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+UNTR,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+UNVR,2025-Feb-Apr,2025-02-03,2025-04-30,Non-Financial,False
+ACES,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+ADMR,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+ADRO,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+AKRA,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+AMMN,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+AMRT,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+ANTM,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+ARTO,2025-May-Jul,2025-05-02,2025-07-31,Financials - Bank,True
+ASII,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+BBCA,2025-May-Jul,2025-05-02,2025-07-31,Financials - Bank,True
+BBNI,2025-May-Jul,2025-05-02,2025-07-31,Financials - Bank,True
+BBRI,2025-May-Jul,2025-05-02,2025-07-31,Financials - Bank,True
+BBTN,2025-May-Jul,2025-05-02,2025-07-31,Financials - Bank,True
+BMRI,2025-May-Jul,2025-05-02,2025-07-31,Financials - Bank,True
+BRIS,2025-May-Jul,2025-05-02,2025-07-31,Financials - Bank,True
+BRPT,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+CPIN,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+CTRA,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+ESSA,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+EXCL,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+GOTO,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+ICBP,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+INCO,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+INDF,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+INKP,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+ISAT,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+ITMG,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+JPFA,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+JSMR,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+KLBF,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+MAPA,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+MAPI,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+MBMA,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+MDKA,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+MEDC,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+PGAS,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+PGEO,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+PTBA,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+SIDO,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+SMGR,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+SMRA,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+TLKM,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+TOWR,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+UNTR,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+UNVR,2025-May-Jul,2025-05-02,2025-07-31,Non-Financial,False
+AADI,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+ACES,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+ADMR,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+ADRO,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+AKRA,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+AMMN,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+AMRT,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+ANTM,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+ARTO,2025-Aug-Oct,2025-08-01,2025-10-31,Financials - Bank,True
+ASII,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+BBCA,2025-Aug-Oct,2025-08-01,2025-10-31,Financials - Bank,True
+BBNI,2025-Aug-Oct,2025-08-01,2025-10-31,Financials - Bank,True
+BBRI,2025-Aug-Oct,2025-08-01,2025-10-31,Financials - Bank,True
+BBTN,2025-Aug-Oct,2025-08-01,2025-10-31,Financials - Bank,True
+BMRI,2025-Aug-Oct,2025-08-01,2025-10-31,Financials - Bank,True
+BRIS,2025-Aug-Oct,2025-08-01,2025-10-31,Financials - Bank,True
+BRPT,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+CPIN,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+CTRA,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+EXCL,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+GOTO,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+ICBP,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+INCO,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+INDF,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+INKP,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+ISAT,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+ITMG,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+JPFA,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+JSMR,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+KLBF,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+MAPA,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+MAPI,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+MBMA,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+MDKA,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+MEDC,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+PGAS,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+PGEO,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+PTBA,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+SCMA,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+SMGR,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+SMRA,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+TLKM,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+TOWR,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+UNTR,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+UNVR,2025-Aug-Oct,2025-08-01,2025-10-31,Non-Financial,False
+AADI,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+ACES,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+ADMR,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+ADRO,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+AKRA,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+AMMN,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+AMRT,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+ANTM,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+ASII,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+BBCA,2025-Nov-Jan2026,2025-11-03,2026-01-30,Financials - Bank,True
+BBNI,2025-Nov-Jan2026,2025-11-03,2026-01-30,Financials - Bank,True
+BBRI,2025-Nov-Jan2026,2025-11-03,2026-01-30,Financials - Bank,True
+BBTN,2025-Nov-Jan2026,2025-11-03,2026-01-30,Financials - Bank,True
+BMRI,2025-Nov-Jan2026,2025-11-03,2026-01-30,Financials - Bank,True
+BRPT,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+BUMI,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+CPIN,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+CTRA,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+DSSA,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+EMTK,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+EXCL,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+GOTO,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+HEAL,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+ICBP,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+INCO,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+INDF,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+INKP,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+ISAT,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+ITMG,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+JPFA,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+KLBF,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+MAPI,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+MBMA,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+MDKA,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+MEDC,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+NCKL,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+PGAS,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+PGEO,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+PTBA,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+SCMA,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+SMGR,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+TLKM,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+TOWR,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+UNTR,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
+UNVR,2025-Nov-Jan2026,2025-11-03,2026-01-30,Non-Financial,False
