@@ -18,7 +18,7 @@ batch_id,in_universe,ticker,fiscal_year,fiscal_quarter,eps_ytd,eps_discrete,anno
 2,False,AKRA,2014,3,,10.2988,2014-11-14,False,1.0,sniper3d1_akra_3q14|lag_date_placeholder
 2,False,AKRA,2015,4,,2.81,2016-02-14,False,1.0,ir_akra_fy15_postsplit_3of4|lag_date_placeholder
 2,True,AKRA,2016,1,,12.9212,2016-04-26,False,1.0,ir_akra_3m16_ni_postsplit
-2,True,AKRA,2016,2,,16.4588,,,1.0,ir_akra_6m16_minus_q1_postsplit
+2,True,AKRA,2016,2,,16.4588,2016-07-26,False,1.0,ir_akra_6m16_minus_q1_postsplit|sniper3e_1_date
 2,True,AKRA,2016,3,,12.2,2016-10-27,False,1.0,investing_idr_splitdiv5|investing_date
 2,True,AKRA,2016,4,,14.0,2017-03-01,False,1.0,investing_idr_splitdiv5|investing_date
 2,True,AKRA,2017,1,,13.6,2017-04-28,False,1.0,investing_idr_splitdiv5|investing_date
@@ -94,7 +94,7 @@ batch_id,in_universe,ticker,fiscal_year,fiscal_quarter,eps_ytd,eps_discrete,anno
 2,False,MPPA,2015,2,,17.462,2015-08-14,False,1.0,sniper3d3_mppa_2015|lag_date_placeholder
 2,False,MPPA,2015,3,,15.9168,2015-11-14,False,1.0,sniper3d3_mppa_2015|lag_date_placeholder
 2,False,MPPA,2015,4,,-14.5204,2016-02-14,False,1.0,sniper3d3_mppa_2015|lag_date_placeholder
-2,True,MPPA,2016,1,,-22.8841,,,1.0,sniper3d3_mppa_2016
+2,True,MPPA,2016,1,,-22.8841,2016-05-02,False,1.0,sniper3d3_mppa_2016|sniper3e_2_date
 2,True,MPPA,2016,2,,19.0277,2016-08-01,False,1.0,sniper3d3_mppa_2016
 2,True,MPPA,2016,3,,9.9145,2016-11-28,False,1.0,sniper3d3_mppa_2016
 2,True,MPPA,2016,4,,1.1008,2017-03-24,False,1.0,sniper3d3_mppa_2016

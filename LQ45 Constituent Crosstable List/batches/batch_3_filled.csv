@@ -80,7 +80,7 @@ batch_id,in_universe,ticker,fiscal_year,fiscal_quarter,eps_ytd,eps_discrete,anno
 3,True,INDY,2019,2,,2.7226,2019-07-26,False,1.0,sniper3d6_indy_2019
 3,True,INDY,2019,3,,-57.9092,2019-11-01,False,1.0,sniper3d6_indy_2019
 3,True,INDY,2019,4,,-29.59,2020-03-18,False,1.0,investing_idr_scale|investing_date
-3,False,INDY,2020,4,,,,,1.0,
+3,False,INDY,2020,4,,-172.6866,2021-02-14,False,1.0,sniper3e_2|lag_date_placeholder
 3,False,INDY,2021,1,,-25.97,2021-05-03,False,1.0,investing_idr_scale|investing_date
 3,False,INDY,2021,2,,58.67,2021-08-02,False,1.0,investing_idr_scale|investing_date
 3,False,INDY,2021,3,,58.48,2021-11-03,False,1.0,investing_idr_scale|investing_date

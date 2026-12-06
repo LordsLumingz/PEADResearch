@@ -4,22 +4,22 @@ Extracted from `THE EFFECT OF EARNINGS SURPRISE ON POST-EARNINGS ANNOUNCEMENT DR
 
 | # | Author (Year) | Title | DOI / Link |
 |---|---|---|---|
-| 1 | Ball, R., & Brown, P. (1968) | An empirical evaluation of accounting income numbers | https://doi.org/10.2307/2490232 |
-| 2 | Ball, R., & Brown, P. (2019) | Ball and Brown (1968) after fifty years | https://www.sciencedirect.com/science/article/pii/S0927538X18306395 *(non-DOI URL in PDF)* |
-| 3 | Barberis, N., Shleifer, A., & Vishny, R. (1998) | A model of investor sentiment | https://doi.org/10.1016/S0304-405X(98)00027-0 |
-| 4 | Bernard, V. L., & Thomas, J. K. (1989) | Post-earnings-announcement drift: Delayed price response or risk premium? | https://doi.org/10.2307/2491062 |
-| 5 | Bernard, V. L., & Thomas, J. K. (1990) | Evidence that stock prices do not fully reflect the implications of current earnings for future earnings | https://doi.org/10.1016/0165-4101(90)90008-R |
-| 6 | Brown, S. J., & Warner, J. B. (1985) | Using daily stock returns: The case of event studies | https://doi.org/10.1016/0304-405X(85)90042-X |
-| 7 | Cai, G., Lin, B., Wei, M., & Xu, X. (2021) | The role of institutional investors in post-earnings announcement drift: Evidence from China | https://doi.org/10.1080/00014788.2020.1773755 |
-| 8 | Chordia, T., Goyal, A., Sadka, G., Sadka, R., & Shivakumar, L. (2009) | Liquidity and the post-earnings-announcement drift | https://doi.org/10.2469/faj.v65.n4.3 |
-| 9 | Dargenidou, C., Tonks, I., & Tsoligkas, F. (2018) | Insider trading and the post-earnings announcement drift | https://doi.org/10.1111/jbfa.12305 |
-| 10 | DellaVigna, S., & Pollet, J. M. (2009) | Investor inattention and Friday earnings announcements | https://doi.org/10.1111/j.1540-6261.2009.01447.x |
-| 11 | Fama, E. F. (1970) | Efficient capital markets: A review of theory and empirical work | https://doi.org/10.2307/2325486 |
-| 12 | Fama, E. F. (1998) | Market efficiency, long-term returns, and behavioral finance | https://doi.org/10.1016/S0304-405X(98)00026-9 |
-| 13 | Fama, E. F., Fisher, L., Jensen, M. C., & Roll, R. (1969) | The adjustment of stock prices to new information | https://doi.org/10.2307/2525569 |
-| 14 | Fitch Ratings (2026) | Fitch revises Indonesia’s outlook to negative; affirms at ‘BBB’ | https://www.fitchratings.com/research/sovereigns/fitch-revises-indonesia-outlook-to-negative-affirms-at-bbb-04-03-2026 *(non-DOI URL in PDF)* |
-| 15 | Hirshleifer, D., Lim, S. S., & Teoh, S. H. (2009) | Driven to distraction: Extraneous events and underreaction to earnings news | https://doi.org/10.1111/j.1540-6261.2009.01501.x |
-| 16 | Ho, T. Q., Nguyen, Y., & Tran, H. (2024) | The impact of insider ownership and institutional ownership on post-earnings-announcement-drift: Evidence from Vietnam | https://doi.org/10.1016/j.ribaf.2024.102352 |
+| 1 | Ho, T. Q., Nguyen, Y., & Tran, H. (2024) | The impact of insider ownership and institutional ownership on post-earnings-announcement-drift: Evidence from Vietnam | https://doi.org/10.1016/j.ribaf.2024.102352 |
+| 2 | Ball, R., & Brown, P. (1968) | An empirical evaluation of accounting income numbers | https://doi.org/10.2307/2490232 |
+| 3 | Ball, R., & Brown, P. (2019) | Ball and Brown (1968) after fifty years | https://www.sciencedirect.com/science/article/pii/S0927538X18306395 *(non-DOI URL in PDF)* |
+| 4 | Barberis, N., Shleifer, A., & Vishny, R. (1998) | A model of investor sentiment | https://doi.org/10.1016/S0304-405X(98)00027-0 |
+| 5 | Bernard, V. L., & Thomas, J. K. (1989) | Post-earnings-announcement drift: Delayed price response or risk premium? | https://doi.org/10.2307/2491062 |
+| 6 | Bernard, V. L., & Thomas, J. K. (1990) | Evidence that stock prices do not fully reflect the implications of current earnings for future earnings | https://doi.org/10.1016/0165-4101(90)90008-R |
+| 7 | Brown, S. J., & Warner, J. B. (1985) | Using daily stock returns: The case of event studies | https://doi.org/10.1016/0304-405X(85)90042-X |
+| 8 | Cai, G., Lin, B., Wei, M., & Xu, X. (2021) | The role of institutional investors in post-earnings announcement drift: Evidence from China | https://doi.org/10.1080/00014788.2020.1773755 |
+| 9 | Chordia, T., Goyal, A., Sadka, G., Sadka, R., & Shivakumar, L. (2009) | Liquidity and the post-earnings-announcement drift | https://doi.org/10.2469/faj.v65.n4.3 |
+| 10 | Dargenidou, C., Tonks, I., & Tsoligkas, F. (2018) | Insider trading and the post-earnings announcement drift | https://doi.org/10.1111/jbfa.12305 |
+| 11 | DellaVigna, S., & Pollet, J. M. (2009) | Investor inattention and Friday earnings announcements | https://doi.org/10.1111/j.1540-6261.2009.01447.x |
+| 12 | Fama, E. F. (1970) | Efficient capital markets: A review of theory and empirical work | https://doi.org/10.2307/2325486 |
+| 13 | Fama, E. F. (1998) | Market efficiency, long-term returns, and behavioral finance | https://doi.org/10.1016/S0304-405X(98)00026-9 |
+| 14 | Fama, E. F., Fisher, L., Jensen, M. C., & Roll, R. (1969) | The adjustment of stock prices to new information | https://doi.org/10.2307/2525569 |
+| 15 | Fitch Ratings (2026) | Fitch revises Indonesia’s outlook to negative; affirms at ‘BBB’ | https://www.fitchratings.com/research/sovereigns/fitch-revises-indonesia-outlook-to-negative-affirms-at-bbb-04-03-2026 *(non-DOI URL in PDF)* |
+| 16 | Hirshleifer, D., Lim, S. S., & Teoh, S. H. (2009) | Driven to distraction: Extraneous events and underreaction to earnings news | https://doi.org/10.1111/j.1540-6261.2009.01501.x |
 | 17 | Hung, M., Li, X., & Wang, S. (2015) | Post-earnings-announcement drift in global markets: Evidence from an information shock | https://doi.org/10.1093/rfs/hhu092 |
 | 18 | Irawati (2025) | KSEI catat investor pasar modal tembus 20,12 juta [KSEI records capital market investors exceeding 20.12 million] | https://infobanknews.com/ksei-catat-investor-pasar-modal-tembus-2012-juta/ *(non-DOI URL in PDF)* |
 | 19 | Livnat, J., & Mendenhall, R. R. (2006) | Comparing the post-earnings announcement drift for surprises calculated from analyst and time series forecasts | https://doi.org/10.1111/j.1475-679X.2006.00196.x |

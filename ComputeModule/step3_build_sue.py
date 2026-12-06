@@ -198,18 +198,27 @@ def build_sue_table(
         how="left",
     )
 
-    n_before_step3 = len(merged)
-    has_eps = (
-        merged["has_8_consec_q"].fillna(False)
-        & merged["eps_q"].notna()
-        & merged["eps_t4_adj"].notna()
-        & merged["announcement_date"].notna()
-    )
-    filtered = merged[has_eps].copy()
-    n_dropped_step3 = n_before_step3 - len(filtered)
+    # Separate tickers with zero trading data (e.g., delisted/suspended tickers)
+    # so they are properly attributed to Table 3.4 Step 4 (missing trading data)
+    # rather than Step 3 (missing 8 consecutive quarters of statements).
+    tickers_with_prices = set(prices_df["ticker"].astype(str).str.strip().str.upper().unique())
+    has_price_ticker = merged["ticker"].isin(tickers_with_prices)
+    n_no_price_ticker = int((~has_price_ticker).sum())
 
+    active_merged = merged[has_price_ticker].copy()
+    has_eps = (
+        active_merged["has_8_consec_q"].fillna(False)
+        & active_merged["eps_q"].notna()
+        & active_merged["eps_t4_adj"].notna()
+        & active_merged["announcement_date"].notna()
+    )
+    filtered = active_merged[has_eps].copy()
+    n_dropped_step3 = len(active_merged) - len(filtered)
+
+    n_before_px = len(filtered)
     filtered = _attach_quarter_end_price(filtered, prices_df)
     filtered = filtered[filtered["price_q_end"].notna() & (filtered["price_q_end"] > 0)].copy()
+    n_dropped_px_qend = n_before_px - len(filtered)
 
     # Eq. (2): SUE_{i,t} = (EPS_{i,t} - EPS_{i,t-4}) / P_{i,t}
     filtered["sue_raw"] = (filtered["eps_q"] - filtered["eps_t4_adj"]) / filtered["price_q_end"]
@@ -227,5 +236,8 @@ def build_sue_table(
     )
     filtered["suer_tercile_prime"] = (filtered["suer_tercile"] - 1.0) / (N_TERCILES - 1.0)
 
-    counts = {"step3_less_no_8q_eps": int(n_dropped_step3)}
+    counts = {
+        "step3_less_no_8q_eps": int(n_dropped_step3),
+        "step4_less_no_price_ticker": int(n_no_price_ticker + n_dropped_px_qend),
+    }
     return filtered.reset_index(drop=True), counts, reconcile_issues

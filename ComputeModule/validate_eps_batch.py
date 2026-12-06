@@ -74,19 +74,20 @@ def validate_eps_file(
     if bad_adj.any():
         errors.append(f"Invalid adj_factor (<=0 or non-finite): {int(bad_adj.sum())}")
 
-    # Check announcement_date
+    # Check announcement_date (null allowed for EPS-only lag-continuity rows;
+    # step3_build_sue.py still excludes null-date rows from event analysis)
     missing_dt = int(df["announcement_date"].isna().sum())
-    if missing_dt > 0:
-        errors.append(f"Rows with null/unparseable announcement_date: {missing_dt}")
+    stats["eps_only_no_date_rows"] = missing_dt
 
-    # Check date plausibility relative to quarter end
+    # Check date plausibility relative to quarter end (on populated dates)
     q_ends = pd.to_datetime(
         [
             pd.Period(f"{y}Q{q}", freq="Q").end_time.normalize()
             for y, q in zip(df["fiscal_year"], df["fiscal_quarter"])
         ]
     )
-    lag_days = (df["announcement_date"] - q_ends).dt.days
+    has_dt = df["announcement_date"].notna()
+    lag_days = (df.loc[has_dt, "announcement_date"] - q_ends[has_dt]).dt.days
     implausible = (lag_days < -5) | (lag_days > 220)
     stats["implausible_date_rows"] = int(implausible.sum())
 

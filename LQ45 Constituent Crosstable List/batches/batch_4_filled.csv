@@ -13,13 +13,13 @@ batch_id,in_universe,ticker,fiscal_year,fiscal_quarter,eps_ytd,eps_discrete,anno
 4,True,AMRT,2023,1,,18.68,2023-05-04,False,1.0,stockanalysis_eps_basic_idr|idx_official_date
 4,True,AMRT,2023,2,,20.15,2023-08-01,True,1.0,stockanalysis_eps_basic_idr|idx_official_date
 4,True,AMRT,2024,1,,21.44,2024-05-02,True,1.0,stockanalysis_eps_basic_idr|idx_official_date
-4,False,BRPT,2015,4,,,,,1.0,
-4,False,BRPT,2016,1,,,,,1.0,
-4,False,BRPT,2016,2,,,,,1.0,
+4,False,BRPT,2015,4,,-0.3295,2016-02-14,False,1.0,sniper3e_4|lag_date_placeholder
+4,False,BRPT,2016,1,,2.2995,2016-05-15,False,1.0,sniper3e_4|lag_date_placeholder
+4,False,BRPT,2016,2,,6.9983,2016-08-14,False,1.0,sniper3e_4|lag_date_placeholder
 4,False,BRPT,2016,3,,8.2118,2016-12-01,False,1.0,sniper3d4_brpt_2016
 4,False,BRPT,2016,4,,7.3937,2017-03-23,False,1.0,sniper3d4_brpt_2016
-4,False,BRPT,2017,1,,,,,1.0,
-4,False,BRPT,2017,2,,,,,1.0,
+4,False,BRPT,2017,1,,9.3814,2017-05-15,False,1.0,sniper3e_4|lag_date_placeholder
+4,False,BRPT,2017,2,,3.4149,2017-08-14,False,1.0,sniper3e_4|lag_date_placeholder
 4,True,BRPT,2017,3,,5.6032,2017-11-30,False,1.0,sniper3d4_brpt_2017
 4,True,BRPT,2017,4,,11.4464,2018-03-22,False,1.0,sniper3d4_brpt_2017
 4,True,BRPT,2018,1,,5.1467,2018-04-17,False,1.0,sniper3d4_brpt_2018
@@ -51,7 +51,7 @@ batch_id,in_universe,ticker,fiscal_year,fiscal_quarter,eps_ytd,eps_discrete,anno
 4,True,BRPT,2024,3,,-1.241,2024-10-31,True,1.0,stockanalysis_ni_div_shares_usd_fx|idx_official_date
 4,True,BRPT,2024,4,,5.0931,2025-03-17,False,1.0,stockanalysis_ni_div_shares_usd_fx|idx_official_date
 4,True,BRPT,2025,1,,2.8584,2025-04-30,True,1.0,stockanalysis_ni_div_shares_usd_fx|idx_official_date
-4,False,ELSA,2014,4,,,,,1.0,
+4,False,ELSA,2014,4,,17.0062,2015-02-14,False,1.0,sniper3e_2|lag_date_placeholder
 4,False,ELSA,2015,1,,8.9059,2015-05-15,False,1.0,sniper3d3_elsa_2015|lag_date_placeholder
 4,False,ELSA,2015,2,,9.317,2015-08-14,False,1.0,sniper3d3_elsa_2015|lag_date_placeholder
 4,False,ELSA,2015,3,,12.7423,2015-11-14,False,1.0,sniper3d3_elsa_2015|lag_date_placeholder
@@ -59,7 +59,7 @@ batch_id,in_universe,ticker,fiscal_year,fiscal_quarter,eps_ytd,eps_discrete,anno
 4,False,ELSA,2016,1,,12.7423,2016-05-15,False,1.0,sniper3d3_elsa_2016|lag_date_placeholder
 4,False,ELSA,2016,2,,7.1097,2016-08-14,False,1.0,sniper3d3_elsa_2016|lag_date_placeholder
 4,True,ELSA,2016,3,,4.5365,2016-11-30,False,1.0,sniper3d3_elsa_2016
-4,True,ELSA,2016,4,,18.2106,,,1.0,sniper3d3_elsa_2016
+4,True,ELSA,2016,4,,18.2106,2017-02-14,False,1.0,sniper3d3_elsa_2016|sniper3e_2_date
 4,True,ELSA,2017,1,,0.71,2017-05-31,False,1.0,investing_idr|investing_date
 4,True,ELSA,2017,2,,1.27,2017-08-30,False,1.0,investing_idr|investing_date
 4,False,ELSA,2017,3,,9.75,2017-11-29,False,1.0,investing_idr|investing_date
@@ -111,7 +111,7 @@ batch_id,in_universe,ticker,fiscal_year,fiscal_quarter,eps_ytd,eps_discrete,anno
 4,False,WIKA,2014,4,,34.8775,2015-02-14,False,1.0,sniper3d1_wika_2014|lag_date_placeholder
 4,False,WIKA,2015,1,,10.0029,2015-05-15,False,1.0,sniper3d1_wika_2015|lag_date_placeholder
 4,False,WIKA,2015,4,,33.1977,2016-02-14,False,1.0,sniper3d1_wika_2015|lag_date_placeholder
-4,True,WIKA,2016,2,,-17.27,,,1.0,ir_wika_fy16_3of4
+4,True,WIKA,2016,2,,30.11,2016-08-19,False,1.0,sniper3e_1|override
 4,True,WIKA,2016,3,,71.0,2016-11-30,False,1.0,investing_idr|investing_date
 4,True,WIKA,2016,4,,93.24,2017-03-31,False,1.0,investing_idr|investing_date
 4,True,WIKA,2017,3,,27.56,2017-11-29,False,1.0,investing_idr|investing_date

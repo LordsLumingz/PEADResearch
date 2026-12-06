@@ -97,9 +97,11 @@ def merge_batches(output_path: Path = QUARTERLY_EPS_FILE) -> None:
     if BATCH_DIR.exists():
         for p in sorted(BATCH_DIR.glob("batch_*_filled.csv")):
             bdf = pd.read_csv(p)
-            # Keep only rows that have EPS and announcement_date populated
+            # Keep all rows with verified EPS (even if announcement_date is null,
+            # so verified EPS stays available for 8-quarter lag continuity while
+            # step3_build_sue.py strictly requires non-null announcement_date for events)
             has_eps = bdf["eps_ytd"].notna() | bdf["eps_discrete"].notna()
-            valid = bdf[has_eps & bdf["announcement_date"].notna()].copy()
+            valid = bdf[has_eps].copy()
             frames.append(valid[REQUIRED_COLS])
             print(f"Loaded {p.name}: {len(valid)}/{len(bdf)} filled rows")
 

@@ -111,12 +111,13 @@ def run_full_pipeline(
         sue_df, prices_df, ihsg_df, lq45_idx_df
     )
 
+    step4_total_drops = counts_3.get("step4_less_no_price_ticker", 0) + counts_4["step4_less_no_car_data"]
     sample_table = pd.DataFrame(
         [
             {"Step": 1, "Criterion": "LQ45 constituent firm-quarters (Q1 2016 - Q4 2025)", "Firm_quarters": counts_12["step1_all_lq45"]},
             {"Step": 2, "Criterion": "Less: financial-sector firm-quarters", "Firm_quarters": -counts_12["step2_less_financials"]},
             {"Step": 3, "Criterion": "Less: firm-quarters without 8 consecutive quarters of statements", "Firm_quarters": -counts_3["step3_less_no_8q_eps"]},
-            {"Step": 4, "Criterion": "Less: firm-quarters without trading data for CAR(-1,+61)", "Firm_quarters": -counts_4["step4_less_no_car_data"]},
+            {"Step": 4, "Criterion": "Less: firm-quarters without trading data for CAR(-1,+61)", "Firm_quarters": -step4_total_drops},
             {"Step": 5, "Criterion": "Final sample", "Firm_quarters": counts_4["final_sample"]},
         ]
     )
