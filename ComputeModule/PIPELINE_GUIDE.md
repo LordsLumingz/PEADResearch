@@ -118,6 +118,9 @@ python step2_fetch_prices.py --start 2015-01-01 --end 2026-12-05
 
 # 4. Once quarterly_eps.csv is also ready, run the full real analysis
 python run_pipeline.py
+
+# 5. Export supplementary Chapter IV tables (read-only; uses outputs/analysis_dataset.csv)
+python export_ch4_tables.py
 ```
 
 ---
@@ -137,6 +140,10 @@ All outputs are written to `ComputeModule/outputs/`:
 | `test_b_regression.csv` | **Test B** pooled OLS (`Eq. 6`) results for H1 and H2 (`α1`, firm-clustered SE, one-tailed p-value, R²). |
 | `robustness_portfolio.csv`, `robustness_regression.csv` | **Table 3.8** robustness checks (LQ45 benchmark, terciles, 30-day window, excluding 2020). |
 | `analysis_dataset.csv` | Cleaned firm-quarter dataset (for archiving as thesis appendix, Section 3.2.4e). |
+| `ch4_quintile_portfolio_means.csv` | From `export_ch4_tables.py`: time-series mean of quarterly D1–D5 and D5−D1 CARs for all three windows (two-tailed t, positive-quarter counts) → **Table 4.3**. |
+| `ch4_spread_by_year.csv` | From `export_ch4_tables.py`: mean quarterly D5−D1 spread per calendar year (3-day & 60-day) → **Table 4.7**. |
+| `ch4_tercile_sides.csv` | From `export_ch4_tables.py`: T3 > 0, T1 < 0, and T3−T1 tests supporting the tercile robustness discussion (Section 4.4). |
+| `ch4_sample_profile.csv` | From `export_ch4_tables.py`: sample composition facts (firm-quarters per quarter, quarters per firm, surprise signs, after-close count, winsorized counts) → **Section 4.1–4.2**. |
 | `eps_reconciliation_issues.csv` | Only created if derived `Q1+Q2+Q3+Q4 != Q4 YTD` for any firm-year (data QC check, Section 3.5.1b). |
 
 ---

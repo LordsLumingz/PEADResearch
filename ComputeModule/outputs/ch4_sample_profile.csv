@@ -1,0 +1,17 @@
+fact,value
+n_firm_quarters,1488.0
+n_firms,78.0
+n_quarters,40.0
+firm_quarters_per_quarter_min,34.0
+firm_quarters_per_quarter_max,40.0
+firm_quarters_per_quarter_mean,37.2
+quarters_per_firm_min,1.0
+quarters_per_firm_max,40.0
+quarters_per_firm_median,16.0
+n_positive_surprise,772.0
+n_negative_surprise,705.0
+n_after_close_announcements,396.0
+n_winsorized_car_m1_p1_ihsg,30.0
+n_winsorized_car_p2_p31_ihsg,30.0
+n_winsorized_car_p2_p61_ihsg,30.0
+n_winsorized_sue,30.0

@@ -1,8 +1,8 @@
 # References Directory Inventory
 
-Populated from [`../REFERENCES.md`](../REFERENCES.md) (29 entries total; reindexed with **Ho, Nguyen, & Tran (2024)** as **#1**).
+Populated from [`../REFERENCES.md`](../REFERENCES.md) (29 proposal entries + 4 Chapter IV–V additions = **33 entries total**; reindexed with **Ho, Nguyen, & Tran (2024)** as **#1**).
 
-## Obtained (29 / 29 files)
+## Obtained (33 / 33 files)
 
 | # | File | Pages / Type | Source |
 |---|---|---|---|
@@ -35,3 +35,7 @@ Populated from [`../REFERENCES.md`](../REFERENCES.md) (29 entries total; reindex
 | 27 | `27_Sekaran_Bougie_2016.pdf` | 11.45 MB (Textbook) | Copied from `Research Methods Books/Research Methods For Business- A Skill Building Approach.pdf` |
 | 28 | `28_Shleifer_Vishny_1997.pdf` | 27 pp. (NBER WP 5167) | `https://www.nber.org/system/files/working_papers/w5167/w5167.pdf` |
 | 29 | `29_Wijayana_Achjari_2020.pdf` | 14 pp. | Moved from repo root (`1-s2.0-S037872061830185X-main.pdf`) |
+| 30 | `30_KSEI_2021.pdf` | 12 pp. | `https://web.ksei.co.id/files/Statistik_Publik_Desember_2021.pdf` |
+| 31 | `31_KSEI_2025.pdf` | 14 pp. | `https://web.ksei.co.id/files/Statistik_Publik_Desember_2025.pdf` |
+| 32 | `32_Frensidy_2021.html` | HTML (102 KB) | `https://feb.ui.ac.id/2021/02/02/budi-frensidy-auto-reject-bawah-7-dibenci-dan-dicinta/` |
+| 33 | `33_Pramana_Putra_Larasdiputra_2023.pdf` | 5 pp. | `https://doi.org/10.51505/IJEBMR.2023.7210` (`ijebmr.com/uploads/pdf/archivepdf/2023/IJEBMR_1124.pdf`) |

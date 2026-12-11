@@ -33,3 +33,12 @@ Extracted from `THE EFFECT OF EARNINGS SURPRISE ON POST-EARNINGS ANNOUNCEMENT DR
 | 27 | Sekaran, U., & Bougie, R. (2016) | Research methods for business: A skill-building approach (7th ed.) | *No DOI or URL listed in PDF* |
 | 28 | Shleifer, A., & Vishny, R. W. (1997) | The limits of arbitrage | https://doi.org/10.1111/j.1540-6261.1997.tb03807.x |
 | 29 | Wijayana, S., & Achjari, D. (2020) | Market reaction to the announcement of an information technology investment: Evidence from Indonesia | https://doi.org/10.1016/j.im.2019.103248 |
+
+## Additional References Added in Chapters IV–V
+
+| # | Author (Year) | Title | DOI / Link |
+|---|---|---|---|
+| 30 | Kustodian Sentral Efek Indonesia (2021) | Statistik pasar modal Indonesia: Desember 2021 [Indonesian capital market statistics: December 2021] | https://web.ksei.co.id/files/Statistik_Publik_Desember_2021.pdf |
+| 31 | Kustodian Sentral Efek Indonesia (2025) | Statistik pasar modal Indonesia: Desember 2025 [Indonesian capital market statistics: December 2025] | https://web.ksei.co.id/files/Statistik_Publik_Desember_2025.pdf |
+| 32 | Frensidy, B. (2021, February 2) | Auto reject bawah 7%, dibenci dan dicinta [7% lower auto-rejection, hated and loved] | https://feb.ui.ac.id/2021/02/02/budi-frensidy-auto-reject-bawah-7-dibenci-dan-dicinta/ |
+| 33 | Pramana, M. S., Putra, I. P. I. P., & Larasdiputra, I. G. D. (2023) | The impact of implementing asymmetric auto reject on liquidity and stock trading volume (Case study on LQ45 stock in Indonesia Stock Exchange) | https://doi.org/10.51505/IJEBMR.2023.7210 |
