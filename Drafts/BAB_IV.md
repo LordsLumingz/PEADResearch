@@ -34,9 +34,9 @@ The sample was selected using the five-step procedure described in Section 3.3. 
 
 Source: Processed by the author (2026); format adapted from Ho et al. (2024, Table 1).
 
-\*Draft only: Excludes 4 subsequently delisted/suspended LQ45 tickers (MYRX, SRIL, TRAM, WSKT; 52 non-financial firm-quarters, 3.35%) due to Yahoo Finance historical price unavailability, following Ho et al. (2024, Table 1) trading-data exclusion. Because Table 3.6 commits to mitigating survivorship bias via historical constituent lists, these 4 tickers should be backfilled from a licensed source (IDX/Bloomberg/Refinitiv/TICMI) for the final version if accessible, or explicitly disclosed as a data-availability limitation.
+\*Excludes 4 subsequently delisted/suspended LQ45 tickers (MYRX, SRIL, TRAM, WSKT; 52 non-financial firm-quarters, 3.35%) due to Yahoo Finance historical price unavailability, following Ho et al. (2024, Table 1) trading-data exclusion; disclosed as a data-availability limitation in Section 5.4a.
 
-The historical constituent lists from the 24 semi-annual LQ45 reviews of 2016–2025 give 1,800 firm-quarters. Removing the financial sector leaves 1,550 non-financial firm-quarters. Ten more are removed in Step 3 because EPS for the same quarter of the prior year (EPS<sub>t−4</sub>) could not be derived from eight consecutive quarters of statements. One is GOTO in Q3 2022, a recent IPO with no comparable prior-year quarter. The other nine are SSMS firm-quarters whose earlier statements fall before the start of the online IDX archive. Step 4 removes 52 firm-quarters of four stocks that were later delisted or suspended and whose price histories are not available from the public price source. The final sample contains **1,488 firm-quarters\*** from **78 firms** across **40 quarters**, or 96.0% of the 1,550 non-financial firm-quarters.
+The historical constituent lists from the 24 LQ45 reviews of 2016–2025 (semi-annual through 2023, quarterly from 2024) give 1,800 firm-quarters. Removing the financial sector leaves 1,550 non-financial firm-quarters. Ten more are removed in Step 3 because EPS for the same quarter of the prior year (EPS<sub>t−4</sub>) could not be derived from eight consecutive quarters of statements. One is GOTO in Q3 2022, a recent IPO with no comparable prior-year quarter. The other nine are SSMS firm-quarters whose earlier statements fall before the start of the online IDX archive. Step 4 removes 52 firm-quarters of four stocks that were later delisted or suspended and whose price histories are not available from the public price source. The final sample contains **1,488 firm-quarters\*** from **78 firms** across **40 quarters**, or 96.0% of the 1,550 non-financial firm-quarters.
 
 The panel is unbalanced because LQ45 membership changes at every review. Each quarter contains between 34 and 40 firm-quarters, 37.2 on average. Firms appear in between 1 and 40 quarters, with a median of 16. This is the expected result of using historical rather than current constituent lists (Table 3.6).
 
@@ -205,7 +205,7 @@ Source: Processed by the author (2026). All p-values are one-tailed. For Equatio
 
 **Excluding 2020.** Dropping the four COVID-19 quarters leaves the spread almost unchanged at 2.95% (p = 0.025). The result does not depend on the 2020 crash and recovery.
 
-**Terciles.** With terciles the spread falls to 1.14% and is not significant (p = 0.135; α₁ p = 0.120). Separately, the top tercile T3 earns +1.42% (p = 0.114) and the bottom tercile T1 earns +0.28% (wrong sign; source `ch4_tercile_sides.csv`). This check failed. The likely reason is the pattern in Table 4.3. The drift is concentrated in the extreme top quintile, and D4 shows no drift (+0.71%; t = 0.52). The top tercile of about 12–13 stocks combines D5 with stocks from D4, which dilutes the D5 effect. Expanding the bottom group adds nothing, because D1 has no drift either. The tercile result therefore narrows the interpretation of H1: the drift applies to the largest positive surprises rather than to earnings surprise in general.
+**Terciles.** With terciles the spread falls to 1.14% and is not significant (p = 0.135; α₁ p = 0.120). Separately, the top tercile T3 earns +1.42% (p = 0.114) and the bottom tercile T1 earns +0.28% (wrong sign). This check failed. The likely reason is the pattern in Table 4.3. The drift is concentrated in the extreme top quintile, and D4 shows no drift (+0.71%; t = 0.52). The top tercile of about 12–13 stocks combines D5 with stocks from D4, which dilutes the D5 effect. Expanding the bottom group adds nothing, because D1 has no drift either. The tercile result therefore narrows the interpretation of H1: the drift applies to the largest positive surprises rather than to earnings surprise in general.
 
 **Supplementary 2026 check.** Table 3.8 also planned a descriptive look at Q1–Q3 2026 announcements. It was omitted because announcements for Q2 and Q3 2026 did not yet have a complete +61 trading-day post-announcement window at the time of analysis, and a single quarter is too few for a meaningful comparison (Section 5.4g).
 
@@ -226,7 +226,7 @@ Source: Processed by the author (2026). All p-values are one-tailed. For Equatio
 | 2024 | 4.45 | 4/4 | 2.20 | 3/4 |
 | 2025 | 4.53 | 4/4 | 0.94 | 2/4 |
 
-Source: Processed by the author (2026); `ch4_spread_by_year.csv`.
+Source: Processed by the author (2026).
 
 The 60-day spread is negative in 2016 and 2017 and positive in every year from 2018 to 2025. The announcement spread is positive in every year except 2017 and is largest in 2019 and 2024–2025. Each yearly figure is based on only four quarters, so Table 4.7 is descriptive and not a formal test of a structural break.
 

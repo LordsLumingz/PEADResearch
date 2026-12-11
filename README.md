@@ -2,8 +2,10 @@
 This is for PEAD Research
 
 ## Repository Structure
-- [AGENTS.md](AGENTS.md) — Agent handoff notes, current project status, and mandatory draft-only disclaimers.
-- `Drafts/` — Chapter IV–V drafts and Appendix A in Markdown, PDF, and Word (all `[TODO-CITE]` and `[AUTHOR CHECK]` items resolved, with mandatory `*` draft-only disclaimer): [BAB_IV.md](Drafts/BAB_IV.md) ([BAB_IV.pdf](Drafts/BAB_IV.pdf)), [BAB_V.md](Drafts/BAB_V.md) ([BAB_V.pdf](Drafts/BAB_V.pdf)), [APPENDIX_AND_REFERENCES.md](Drafts/APPENDIX_AND_REFERENCES.md) ([APPENDIX_AND_REFERENCES.pdf](Drafts/APPENDIX_AND_REFERENCES.pdf)), combined [BAB_IV_V_Complete_Draft.pdf](Drafts/BAB_IV_V_Complete_Draft.pdf), and merged Word [BAB_IV_V_Complete_Draft.docx](Drafts/BAB_IV_V_Complete_Draft.docx).
+- [AGENTS.md](AGENTS.md) — Agent handoff notes, current project status, and mandatory limitation disclosures.
+- `Drafts/` — Full thesis and chapter sources in Markdown, Word, and PDF:
+  - **Full submission files:** [Full_Thesis_PEAD_LQ45.docx](Drafts/Full_Thesis_PEAD_LQ45.docx) and [Full_Thesis_PEAD_LQ45.pdf](Drafts/Full_Thesis_PEAD_LQ45.pdf) (`68` pages: Cover, Front Matter `i–viii` with live Word `DAFTAR ISI` / `DAFTAR TABEL` / `DAFTAR GAMBAR`, Chapters I–V, 33-entry `DAFTAR PUSTAKA`, and `APPENDIX A`), built reproducibly by `Drafts/build_full_thesis.py`, `Drafts/finalize_word.ps1`, and `Drafts/make_fig_3_1.py`.
+  - **Markdown sources & figures:** [BAB_I_III.md](Drafts/BAB_I_III.md), [BAB_IV.md](Drafts/BAB_IV.md), [BAB_V.md](Drafts/BAB_V.md), [DAFTAR_PUSTAKA_MERGED.md](Drafts/DAFTAR_PUSTAKA_MERGED.md), [APPENDIX_AND_REFERENCES.md](Drafts/APPENDIX_AND_REFERENCES.md), and `Drafts/figures/`.
 - [REFERENCES.md](REFERENCES.md) — 29 proposal references (`DAFTAR PUSTAKA`) + 4 verified Chapter IV–V additions (`References/` 01–33).
 - `LQ45 Constituent Crosstable List/` — Historical LQ45 constituent lists (`lq45_constituents.csv`, `lq45_crosstable_2016_2025.csv`, 24 reviews 2016–2025) plus templates (`lq45_constituents_template.csv`, `quarterly_eps_template.csv`).
 - `JKSE DATA/` — Daily adjusted prices (`daily_prices.csv`, 78 non-financial LQ45 tickers), IHSG (`ihsg_daily.csv`), and LQ45 index (`lq45_index_daily.csv`) pulled via `yfinance`, plus templates.

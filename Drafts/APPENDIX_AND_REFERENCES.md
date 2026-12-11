@@ -59,6 +59,6 @@ Merge the following four APA 7th entries alphabetically into *DAFTAR PUSTAKA* al
 | 2025Q4 | 8 | 8 | 8 | 8 | 8 | 40 |
 | **Total** | **316** | **285** | **293** | **285** | **309** | **1488** |
 
-Source: Processed by the author (2026) from `quintile_counts_per_quarter.csv`.
+Source: Processed by the author (2026).
 
-\*Draft only: Excludes 4 subsequently delisted/suspended LQ45 tickers (MYRX, SRIL, TRAM, WSKT; 52 non-financial firm-quarters, 3.35%) due to Yahoo Finance historical price unavailability, following Ho et al. (2024, Table 1) trading-data exclusion. Because Table 3.6 commits to mitigating survivorship bias via historical constituent lists, these 4 tickers should be backfilled from a licensed source (IDX/Bloomberg/Refinitiv/TICMI) for the final version if accessible, or explicitly disclosed as a data-availability limitation.
+\*Excludes 4 subsequently delisted/suspended LQ45 tickers (MYRX, SRIL, TRAM, WSKT; 52 non-financial firm-quarters, 3.35%) due to Yahoo Finance historical price unavailability, following Ho et al. (2024, Table 1) trading-data exclusion; disclosed as a data-availability limitation in Section 5.4a.
