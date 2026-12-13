@@ -238,12 +238,22 @@ class ThesisBuilder:
         sec.page_width, sec.page_height = PAGE_W, PAGE_H
         sec.top_margin, sec.left_margin = MARGIN_TOP, MARGIN_LEFT
         sec.bottom_margin, sec.right_margin = MARGIN_BOTTOM, MARGIN_RIGHT
+        sec.header_distance = Cm(1.5)
         sec.footer_distance = Cm(1.25)
 
-    def new_section(self, fmt: str, start: int, add_page_number: bool):
+    def new_section(self, fmt: str, start: int, add_page_number: bool, header_text: str | None = None):
         sec = self.doc.add_section(WD_SECTION.NEW_PAGE)
         self._setup_section(sec)
         set_page_numbering(sec, fmt, start)
+        if header_text:
+            sec.header.is_linked_to_previous = False
+            hp = sec.header.paragraphs[0]
+            hp.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+            hp.paragraph_format.space_before = Pt(0)
+            hp.paragraph_format.space_after = Pt(0)
+            hr = hp.add_run(header_text)
+            set_font(hr, size=Pt(8))
+            hr.font.color.rgb = RGBColor(0x88, 0x88, 0x88)
         if add_page_number:
             sec.footer.is_linked_to_previous = False
             fp = sec.footer.paragraphs[0]
@@ -544,8 +554,13 @@ def build_docx() -> Path:
         else:
             tb.render_markdown(blk, DRAFTS, mode="front")
 
-    # 3. Chapters I-V, references, appendix (section 3, arabic from 1)
-    tb.new_section("decimal", 1, add_page_number=False)
+    # 3. Chapters I-V, references, appendix (section 3, arabic from 1, subtle running header)
+    tb.new_section(
+        "decimal",
+        1,
+        add_page_number=False,
+        header_text="Azim Muzakki Hasnan — 24/539405/SV/24597",
+    )
     for blk in chapter_blocks:
         tb.render_markdown(blk, DRAFTS, mode="chapter")
     tb.render_markdown((DRAFTS / "BAB_IV.md").read_text(encoding="utf-8"), DRAFTS, mode="chapter")
@@ -557,9 +572,14 @@ def build_docx() -> Path:
         raise SystemExit("APPENDIX_AND_REFERENCES.md has no '# APPENDIX A' heading")
     tb.render_markdown(app[idx:], DRAFTS, mode="chapter")
 
-    tb.doc.core_properties.title = ("The Effect of Earnings Surprise on Post-Earnings Announcement Drift: "
-                                    "Evidence from LQ45 Stocks on the Indonesia Stock Exchange")
-    tb.doc.core_properties.author = "Azim Muzakki Hasnan"
+    cp = tb.doc.core_properties
+    cp.title = ("The Effect of Earnings Surprise on Post-Earnings Announcement Drift: "
+                "Evidence from LQ45 Stocks on the Indonesia Stock Exchange")
+    cp.author = "Azim Muzakki Hasnan"
+    cp.subject = "Post-Earnings Announcement Drift (PEAD); LQ45; Indonesia Stock Exchange (Q1 2016 - Q4 2025)"
+    cp.keywords = "PEAD, earnings surprise, SUE, LQ45, Indonesia Stock Exchange, market efficiency, asymmetric drift"
+    cp.comments = ("Author: Azim Muzakki Hasnan | NIM: 24/539405/SV/24597 | "
+                   "Banking Study Program, Vocational College, Universitas Gadjah Mada | 2026")
     tb.doc.save(str(OUT_DOCX))
     print(f"Saved {OUT_DOCX} ({OUT_DOCX.stat().st_size:,} bytes; {len(tb.doc.tables)} tables; "
           f"{len(tb.doc.inline_shapes)} images; {len(tb.doc.paragraphs)} paragraphs)")
