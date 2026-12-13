@@ -487,7 +487,7 @@ class ThesisBuilder:
                 add_inline(p, txt[2:], size=Pt(14), bold=True)
                 p.paragraph_format.space_after = Pt(18)
             else:
-                add_inline(p, txt, size=Pt(13) if txt.startswith("**PENGARUH") or txt.startswith("**THE EFFECT") else Pt(12))
+                add_inline(p, txt, size=Pt(13) if txt.startswith("**THE EFFECT") else Pt(12))
 
     def toc_page(self, title: str, instr: str, as_heading: bool):
         if as_heading:
@@ -533,13 +533,13 @@ def build_docx() -> Path:
     chapter_blocks = []
     for blk in blocks[1:]:
         h = first_heading(blk)
-        if h == "DAFTAR ISI":
-            tb.toc_page("DAFTAR ISI", 'TOC \\o "1-2" \\h \\z', as_heading=False)
-        elif h == "DAFTAR TABEL":
-            tb.toc_page("DAFTAR TABEL", 'TOC \\h \\z \\t "Table Caption,1"', as_heading=True)
-        elif h == "DAFTAR GAMBAR":
-            tb.toc_page("DAFTAR GAMBAR", 'TOC \\h \\z \\t "Figure Caption,1"', as_heading=True)
-        elif h.startswith("BAB"):
+        if h == "TABLE OF CONTENTS":
+            tb.toc_page("TABLE OF CONTENTS", 'TOC \\o "1-2" \\h \\z', as_heading=False)
+        elif h == "LIST OF TABLES":
+            tb.toc_page("LIST OF TABLES", 'TOC \\h \\z \\t "Table Caption,1"', as_heading=True)
+        elif h == "LIST OF FIGURES":
+            tb.toc_page("LIST OF FIGURES", 'TOC \\h \\z \\t "Figure Caption,1"', as_heading=True)
+        elif h.startswith("CHAPTER"):
             chapter_blocks.append(blk)
         else:
             tb.render_markdown(blk, DRAFTS, mode="front")

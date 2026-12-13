@@ -42,3 +42,13 @@ Extracted from `THE EFFECT OF EARNINGS SURPRISE ON POST-EARNINGS ANNOUNCEMENT DR
 | 31 | Kustodian Sentral Efek Indonesia (2025) | Statistik pasar modal Indonesia: Desember 2025 [Indonesian capital market statistics: December 2025] | https://web.ksei.co.id/files/Statistik_Publik_Desember_2025.pdf |
 | 32 | Frensidy, B. (2021, February 2) | Auto reject bawah 7%, dibenci dan dicinta [7% lower auto-rejection, hated and loved] | https://feb.ui.ac.id/2021/02/02/budi-frensidy-auto-reject-bawah-7-dibenci-dan-dicinta/ |
 | 33 | Pramana, M. S., Putra, I. P. I. P., & Larasdiputra, I. G. D. (2023) | The impact of implementing asymmetric auto reject on liquidity and stock trading volume (Case study on LQ45 stock in Indonesia Stock Exchange) | https://doi.org/10.51505/IJEBMR.2023.7210 |
+
+## Additional References Added for Accounting Standards Disclosure (PSAK vs. VAS)
+
+| # | Author (Year) | Title | DOI / Link |
+|---|---|---|---|
+| 34 | IFRS Foundation (2024) | IFRS standards—Application around the world: Jurisdictional profile: Indonesia | https://www.ifrs.org/content/dam/ifrs/publications/jurisdictions/pdf-profiles/indonesia-ifrs-profile.pdf |
+| 35 | IFRS Foundation (2016) | IFRS standards—Application around the world: Jurisdictional profile: Vietnam | https://www.ifrs.org/content/dam/ifrs/publications/jurisdictions/pdf-profiles/vietnam-ifrs-profile.pdf |
+| 36 | World Bank (2016) | Vietnam: Report on the observance of standards and codes (ROSC)—Accounting and auditing module | https://documents.worldbank.org/curated/en/220021512482581847/pdf/121901-ROSC-PUBLIC-FinalROSCEN.pdf |
+
+*Note: Items #15 (Fitch Ratings, 2026), #21 (Moody's Ratings, 2026), #22 (MSCI, 2026), and #27 (Sekaran & Bougie, 2016) were removed from the final English paper (`Drafts/DAFTAR_PUSTAKA_MERGED.md`, 32 active entries).*

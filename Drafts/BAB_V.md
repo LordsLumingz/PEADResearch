@@ -4,7 +4,7 @@ DRAFT NOTES (remove before submission)
 - All [TODO-CITE] and [AUTHOR CHECK] markers resolved.
 -->
 
-# BAB V
+# CHAPTER V
 # CONCLUSIONS AND RECOMMENDATIONS
 
 ## 5.1 Conclusions
@@ -25,7 +25,7 @@ a. **Underreaction beyond illiquid stocks.** Limits-to-arbitrage theory predicts
 
 b. **Asymmetry as a boundary condition.** The standard PEAD framework predicts drift on both sides of the surprise distribution. The one-sided drift found here shows that, in a large-cap emerging-market segment, underreaction may depend on the sign of the news. Theories of PEAD should therefore explain why good and bad news are processed at different speeds, rather than treating the drift as a symmetric long-short phenomenon.
 
-c. **Out-of-sample evidence.** The study adds a recent (2016–2025) out-of-sample test to the cross-country literature, which remains inconclusive (Hung et al., 2015). It uses the same design as Ho et al. (2024), so the two markets can be compared directly.
+c. **Out-of-sample evidence across accounting regimes.** The study adds a recent (2016–2025) out-of-sample test to the cross-country literature (Hung et al., 2015) using the same design as Ho et al. (2024). Finding roughly half of Vietnam's spread under Indonesia's IFRS-converged PSAK—and no downward drift on bad news—supports the view that stronger accounting standards compress valuation uncertainty relative to historical-cost VAS (IFRS Foundation, 2024; World Bank, 2016), while leaving positive-surprise underreaction intact.
 
 ## 5.3 Practical Implications
 
@@ -37,7 +37,7 @@ b. **Retail investors.** The gradual incorporation of good news is a channel thr
 
 c. **Listed firms.** The test results establish that even among LQ45 firms, large positive earnings surprises are priced only partly at the announcement (+1.26%) and take another 60 trading days to be absorbed (+2.75%). Because cross-country evidence shows that higher reporting quality reduces PEAD (Hung et al., 2015), clearer explanations of the drivers and persistence of earnings growth in quarterly releases and investor briefings are a practical step firms can take to help the market process good news faster, although firm-level disclosure quality was not tested directly in this study.
 
-d. **The IDX and OJK.** The study provides a 2016–2025 baseline of how efficiently earnings news was priced in the market's leading stocks before the 2026 transparency reforms (1% shareholder disclosure and a 15% minimum free float). Repeating the test after these reforms would show whether they speed up price discovery, which bears on the market-credibility concerns raised by MSCI (2026).
+d. **The IDX and OJK.** The study provides a 2016–2025 empirical baseline of how efficiently quarterly earnings news is priced in Indonesia's flagship liquid index. The persistence of good-news drift highlights scope for clearer standardized earnings-release summaries and targeted retail investor education on interpreting quarterly financial disclosures.
 
 ## 5.4 Limitations
 
@@ -53,21 +53,19 @@ e. **Simple benchmark and no controls.** Abnormal returns are market-adjusted ra
 
 f. **Seasonal random-walk surprise.** Without consistent analyst forecasts, SUE measures surprise relative to the same quarter of the prior year. This may misclassify surprises for firms with predictable earnings growth.
 
-g. **Transaction costs and the 2026 period.** Trading costs are discussed but not modeled (Section 1.4.1e). The supplementary Q1–Q3 2026 check in Table 3.8 could not be carried out because post-announcement windows were incomplete at the time of analysis.
+g. **Transaction costs.** Trading costs, brokerage commissions, and bid-ask spreads are discussed but not modeled (Section 1.4.1e), so the gross spread should not be interpreted as a net trading profit.
 
 ## 5.5 Recommendations for Future Research
 
 a. **Explain the asymmetry.** Test directly why bad news is priced quickly and good news slowly in LQ45 stocks. Possible approaches include attention proxies (same-day announcement counts, as in Hirshleifer et al., 2009; Friday releases, as in DellaVigna & Pollet, 2009), investor-type trading data (foreign versus domestic, retail versus institutional), and IDX short-selling and price-limit rules.
 
-b. **Add the ownership channel.** Re-introduce the insider and institutional ownership moderators of Ho et al. (2024), which were left out of this study by design, using IDX ownership disclosures, especially the 1% shareholder data available from 2026.
+b. **Add the ownership channel.** Re-introduce the insider and institutional ownership moderators of Ho et al. (2024), which were left out of this study by design, using IDX ownership disclosures.
 
 c. **Wider samples.** Extend the test beyond LQ45 to the full IDX or to IDX80/Kompas100, so that the drift can be compared across liquidity levels within one market.
 
 d. **Richer benchmarks and controls.** Use size- or characteristic-matched benchmarks, risk-factor models and firm controls (size, book-to-market, momentum, turnover) to check that the drift is not a proxy for known return patterns.
 
-e. **Post-reform evaluation.** Repeat the analysis for announcements from 2026 onward once complete windows are available, to measure whether the 2026 transparency reforms changed the speed at which earnings news is priced.
-
-f. **Complete the sample.** Backfill the four delisted stocks from a licensed source and re-run the tests to assess any survivorship effect on the bad-news side.
+e. **Complete the sample.** Backfill the four delisted stocks from a licensed source and re-run the tests to assess any survivorship effect on the bad-news side.
 
 ---
 

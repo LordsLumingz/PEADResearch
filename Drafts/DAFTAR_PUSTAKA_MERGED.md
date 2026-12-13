@@ -1,4 +1,4 @@
-# DAFTAR PUSTAKA
+# REFERENCES
 
 Ball, R., & Brown, P. (1968). An empirical evaluation of accounting income numbers. *Journal of Accounting Research*, *6*(2), 159–178. https://doi.org/10.2307/2490232
 
@@ -26,9 +26,7 @@ Fama, E. F. (1998). Market efficiency, long-term returns, and behavioral finance
 
 Fama, E. F., Fisher, L., Jensen, M. C., & Roll, R. (1969). The adjustment of stock prices to new information. *International Economic Review*, *10*(1), 1–21. https://doi.org/10.2307/2525569
 
-Fitch Ratings. (2026, March 4). *Fitch revises Indonesia's outlook to negative; affirms at 'BBB'* [Rating action commentary]. https://www.fitchratings.com/research/sovereigns/fitch-revises-indonesia-outlook-to-negative-affirms-at-bbb-04-03-2026
-
-Frensidy, B. (2021, February 2). *Auto reject bawah 7%, dibenci dan dicinta* [7% lower auto-rejection, hated and loved]. Fakultas Ekonomi dan Bisnis Universitas Indonesia. https://feb.ui.ac.id/2021/02/02/budi-frensidy-auto-reject-bawah-7-dibenci-dan-dicinta/
+Frensidy, B. (2021, February 2). *7% lower auto-rejection, hated and loved* [Original work in Indonesian]. Faculty of Economics and Business, Universitas Indonesia. https://feb.ui.ac.id/2021/02/02/budi-frensidy-auto-reject-bawah-7-dibenci-dan-dicinta/
 
 Hirshleifer, D., Lim, S. S., & Teoh, S. H. (2009). Driven to distraction: Extraneous events and underreaction to earnings news. *The Journal of Finance*, *64*(5), 2289–2325. https://doi.org/10.1111/j.1540-6261.2009.01501.x
 
@@ -36,19 +34,19 @@ Ho, T. Q., Nguyen, Y., & Tran, H. (2024). The impact of insider ownership and in
 
 Hung, M., Li, X., & Wang, S. (2015). Post-earnings-announcement drift in global markets: Evidence from an information shock. *The Review of Financial Studies*, *28*(4), 1242–1283. https://doi.org/10.1093/rfs/hhu092
 
-Irawati. (2025, December 23). KSEI catat investor pasar modal tembus 20,12 juta [KSEI records capital market investors exceeding 20.12 million]. *Infobanknews*. https://infobanknews.com/ksei-catat-investor-pasar-modal-tembus-2012-juta/
+IFRS Foundation. (2016). *IFRS standards—Application around the world: Jurisdictional profile: Vietnam*. https://www.ifrs.org/content/dam/ifrs/publications/jurisdictions/pdf-profiles/vietnam-ifrs-profile.pdf
 
-Kustodian Sentral Efek Indonesia. (2021). *Statistik pasar modal Indonesia: Desember 2021* [Indonesian capital market statistics: December 2021]. https://web.ksei.co.id/files/Statistik_Publik_Desember_2021.pdf
+IFRS Foundation. (2024). *IFRS standards—Application around the world: Jurisdictional profile: Indonesia*. https://www.ifrs.org/content/dam/ifrs/publications/jurisdictions/pdf-profiles/indonesia-ifrs-profile.pdf
 
-Kustodian Sentral Efek Indonesia. (2025). *Statistik pasar modal Indonesia: Desember 2025* [Indonesian capital market statistics: December 2025]. https://web.ksei.co.id/files/Statistik_Publik_Desember_2025.pdf
+Indonesian Central Securities Depository. (2021). *Indonesian capital market statistics: December 2021* [Original work in Indonesian]. https://web.ksei.co.id/files/Statistik_Publik_Desember_2021.pdf
+
+Indonesian Central Securities Depository. (2025). *Indonesian capital market statistics: December 2025* [Original work in Indonesian]. https://web.ksei.co.id/files/Statistik_Publik_Desember_2025.pdf
+
+Irawati. (2025, December 23). KSEI records capital market investors exceeding 20.12 million [Original work in Indonesian]. *Infobanknews*. https://infobanknews.com/ksei-catat-investor-pasar-modal-tembus-2012-juta/
 
 Livnat, J., & Mendenhall, R. R. (2006). Comparing the post-earnings announcement drift for surprises calculated from analyst and time series forecasts. *Journal of Accounting Research*, *44*(1), 177–205. https://doi.org/10.1111/j.1475-679X.2006.00196.x
 
 Mendenhall, R. R. (2004). Arbitrage risk and post-earnings-announcement drift. *The Journal of Business*, *77*(4), 875–894. https://doi.org/10.1086/422627
-
-Moody's Ratings. (2026, February 5). *Rating action: Moody's Ratings changes Indonesia's outlook to negative from stable, affirms Baa2 rating* [Press release]. Bank Indonesia. https://www.bi.go.id/en/publikasi/ruang-media/news-release/Documents/SP_282726_rating-action-moodys.pdf
-
-MSCI. (2026, October 15). *MSCI launches a consultation on a proposal to reclassify Indonesia from Emerging Market to Standalone Market status* [Press release]. https://www.msci.com/downloads/documents/press-releases/media-room/Indonesia_PR_Oct_26.pdf
 
 Nainggolan, R. (2025). Examining the information efficiency of Indonesia equity market: Evidence from earnings announcements. *International Journal of Economics and Financial Issues*, *15*(1), 265–271. https://doi.org/10.32479/ijefi.16797
 
@@ -58,10 +56,10 @@ Piyawannasuth, P. (2025). *The information spillover effects of earnings announc
 
 Pramana, M. S., Putra, I. P. I. P., & Larasdiputra, I. G. D. (2023). The impact of implementing asymmetric auto reject on liquidity and stock trading volume (Case study on LQ45 stock in Indonesia Stock Exchange). *International Journal of Economics, Business and Management Research*, *7*(2), 130–134. https://doi.org/10.51505/IJEBMR.2023.7210
 
-Ramdhani, M. A. (2021). *Pengaruh komponen earnings surprise dan likuiditas saham terhadap post-earnings announcement drift (Studi di Bursa Efek Indonesia pada tahun 2017–2019)* [The effect of earnings surprise components and stock liquidity on post-earnings announcement drift: A study on the Indonesia Stock Exchange, 2017–2019] [Undergraduate thesis, Universitas Gadjah Mada]. ETD UGM. http://etd.repository.ugm.ac.id/
-
-Sekaran, U., & Bougie, R. (2016). *Research methods for business: A skill-building approach* (7th ed.). Wiley.
+Ramdhani, M. A. (2021). *The effect of earnings surprise components and stock liquidity on post-earnings announcement drift: A study on the Indonesia Stock Exchange, 2017–2019* [Undergraduate thesis, Universitas Gadjah Mada; original work in Indonesian]. ETD UGM. http://etd.repository.ugm.ac.id/
 
 Shleifer, A., & Vishny, R. W. (1997). The limits of arbitrage. *The Journal of Finance*, *52*(1), 35–55. https://doi.org/10.1111/j.1540-6261.1997.tb03807.x
 
 Wijayana, S., & Achjari, D. (2020). Market reaction to the announcement of an information technology investment: Evidence from Indonesia. *Information & Management*, *57*, 103248. https://doi.org/10.1016/j.im.2019.103248
+
+World Bank. (2016). *Vietnam: Report on the observance of standards and codes (ROSC)—Accounting and auditing module*. World Bank Group. https://documents.worldbank.org/curated/en/220021512482581847/pdf/121901-ROSC-PUBLIC-FinalROSCEN.pdf

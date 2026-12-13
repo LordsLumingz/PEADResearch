@@ -1,26 +1,24 @@
 <!-- FRONT MATTER -->
 
-# TUGAS AKHIR
-
-**PENGARUH EARNINGS SURPRISE TERHADAP POST-EARNINGS ANNOUNCEMENT DRIFT: BUKTI DARI SAHAM LQ45 DI BURSA EFEK INDONESIA**
+# FINAL RESEARCH PAPER
 
 **THE EFFECT OF EARNINGS SURPRISE ON POST-EARNINGS ANNOUNCEMENT DRIFT: EVIDENCE FROM LQ45 STOCKS ON THE INDONESIA STOCK EXCHANGE**
 
-![Logo Universitas Gadjah Mada](figures/ugm_logo.jpg)
+![Universitas Gadjah Mada Logo](figures/ugm_logo.jpg)
 
-Disusun untuk memenuhi tugas akhir mata kuliah Business Research Methods
+Submitted in partial fulfillment of the Business Research Methods course
 
-**Dosen Pengampu:**  
+**Lecturers:**  
 Paramita Her Astuti, S.E., M.Sc.  
 Dr. Raeef Abdullah Altamimi, M.Acc.
 
-**Oleh:**  
+**By:**  
 Azim Muzakki Hasnan  
 24/539405/SV/24597
 
-**PROGRAM STUDI PERBANKAN**  
-**DEPARTEMEN EKONOMIKA DAN BISNIS**  
-**SEKOLAH VOKASI**  
+**BANKING STUDY PROGRAM**  
+**DEPARTMENT OF ECONOMICS AND BUSINESS**  
+**VOCATIONAL COLLEGE**  
 **UNIVERSITAS GADJAH MADA**  
 **2026**
 
@@ -36,59 +34,50 @@ This study investigates whether quarterly earnings surprises generate post-earni
 
 ---
 
-## ABSTRAK
-
-Penelitian ini menguji apakah kejutan laba (*earnings surprise*) kuartalan menghasilkan *post-earnings announcement drift* (PEAD) pada saham non-keuangan konstituen indeks LQ45 di Bursa Efek Indonesia (BEI). Dengan menggunakan daftar konstituen historis LQ45 dari 24 tinjauan indeks selama Q1 2016 – Q4 2025, sampel akhir mencakup 1.488 *firm-quarters*\* dari 78 perusahaan non-keuangan selama 40 kuartal. Mengikuti Bernard dan Thomas (1989) serta Ho et al. (2024), *earnings surprise* diukur menggunakan *standardized unexpected earnings* (SUE) berbasis *seasonal random walk*, diurutkan ke dalam lima kuintil kuartalan (D1 hingga D5), dan *cumulative abnormal return* (CAR) dihitung terhadap Indeks Harga Saham Gabungan (IHSG). Pengujian hipotesis dilakukan melalui uji portofolio deret waktu kuartalan (*one-sample t-test* dengan galat baku Newey-West dan uji *Wilcoxon signed-rank*) serta regresi *pooled* dengan efek tetap kuartal dan galat baku terklaster per perusahaan. Hasil penelitian menunjukkan bahwa *earnings surprise* berpengaruh positif signifikan terhadap *drift* 60 hari pasca-pengumuman, CAR(+2,+61), dengan rata-rata *spread* kuartalan D5 − D1 sebesar 3,09% (p = 0,013) dan koefisien regresi 2,56% (p = 0,019), sehingga H1 terdukung. *Earnings surprise* juga berpengaruh positif signifikan terhadap reaksi pengumuman tiga hari, CAR(−1,+1), dengan *spread* D5 − D1 sebesar 2,51% (p < 0,001) dan koefisien regresi 2,85% (p < 0,001), sehingga H2 terdukung. Pengujian terpisah pada kedua sisi menunjukkan asimetri yang jelas: kuintil kejutan tertinggi (D5) mengalami *drift* positif sebesar +2,75% (p = 0,023, H3a terdukung), sedangkan kuintil kejutan terendah (D1) tidak menunjukkan *drift* negatif yang signifikan (−0,34%, p = 0,388, H3b tidak terdukung). Hasil utama konsisten saat indeks LQ45 digunakan sebagai tolok ukur (3,29%, p = 0,011), pada jendela 30 hari bursa (1,89%, p = 0,036), saat mengecualikan kuartal COVID-19 tahun 2020 (2,95%, p = 0,025), dan pada uji non-parametrik (Wilcoxon p = 0,024), tetapi tidak signifikan pada portofolio tersil (1,14%, p = 0,135), yang menunjukkan bahwa *drift* terkonsentrasi pada kejutan positif yang paling ekstrem. Secara keseluruhan, saham-saham paling likuid di BEI masih mengalami *underreaction* terhadap berita laba positif yang kuat, sementara berita laba negatif telah tercermin secara cepat pada jendela pengumuman.
-
-**Kata kunci:** *post-earnings announcement drift*, *earnings surprise*, SUE, LQ45, Bursa Efek Indonesia, efisiensi pasar, *drift* asimetris.
-
----
-
-## DAFTAR ISI
+## TABLE OF CONTENTS
 
 - ABSTRACT
-- ABSTRAK
-- DAFTAR ISI
-- DAFTAR TABEL
-- DAFTAR GAMBAR
-- DAFTAR ISTILAH
-- **BAB I INTRODUCTION**
+- TABLE OF CONTENTS
+- LIST OF TABLES
+- LIST OF FIGURES
+- GLOSSARY
+- **CHAPTER I INTRODUCTION**
   - 1.1 Research Background
   - 1.2 Problem Definition
   - 1.3 Research Questions and Research Objectives
   - 1.4 Scope and Significance of the Study
   - 1.5 Research Novelty
-- **BAB II LITERATURE REVIEW AND THEORETICAL FRAMEWORK**
+- **CHAPTER II LITERATURE REVIEW AND THEORETICAL FRAMEWORK**
   - 2.1 Literature Synthesis
   - 2.2 Theoretical Framework and Conceptual Model
   - 2.3 Hypotheses Development
-- **BAB III RESEARCH METHODOLOGY**
+- **CHAPTER III RESEARCH METHODOLOGY**
   - 3.1 Research Design
   - 3.2 Operational Definition and Measurement
   - 3.3 Population and Sampling Design
   - 3.4 Data Collection Methods and Bias Reduction
   - 3.5 Data Analysis Plan
   - 3.6 Research Ethics
-- **BAB IV RESULTS AND DISCUSSION**
+- **CHAPTER IV RESULTS AND DISCUSSION**
   - 4.1 Sample and Data Screening
   - 4.2 Descriptive Statistics
   - 4.3 Hypothesis Testing
   - 4.4 Robustness Checks
   - 4.5 Discussion
-- **BAB V CONCLUSIONS AND RECOMMENDATIONS**
+- **CHAPTER V CONCLUSIONS AND RECOMMENDATIONS**
   - 5.1 Conclusions
   - 5.2 Theoretical Implications
   - 5.3 Practical Implications
   - 5.4 Limitations
   - 5.5 Recommendations for Future Research
-- **DAFTAR PUSTAKA**
+- **REFERENCES**
 - **APPENDIX A**
 
 ---
 
-## DAFTAR TABEL
+## LIST OF TABLES
 
-- Table 1.1. Business Symptoms versus the Core Management Problem
+- Table 1.1. Core Research Problem and Market Context
 - Table 1.2. Preliminary Evidence on Delayed Price Responses
 - Table 1.3. Research Questions and Matching Research Objectives
 - Table 1.4. Positioning of This Study against Prior Studies
@@ -116,7 +105,7 @@ Penelitian ini menguji apakah kejutan laba (*earnings surprise*) kuartalan mengh
 
 ---
 
-## DAFTAR GAMBAR
+## LIST OF FIGURES
 
 - Figure 2.1. Conceptual Model of the Study
 - Figure 3.1. Research Procedure
@@ -124,33 +113,33 @@ Penelitian ini menguji apakah kejutan laba (*earnings surprise*) kuartalan mengh
 
 ---
 
-## DAFTAR ISTILAH
+## GLOSSARY
 
 | Term | Definition |
 |---|---|
 | AR | Abnormal return: actual stock return minus the benchmark (IHSG) return |
-| ARB | *Auto Reject Bawah*: lower daily price auto-rejection limit on the IDX |
+| ARB | Lower daily price auto-rejection limit on the IDX |
 | CAR | Cumulative abnormal return over a stated window of trading days |
 | C-BEST | Central Depository and Book-Entry Settlement System (equity and other securities accounts at KSEI) |
 | D1 … D5 | Earnings-surprise quintile portfolios (D1 = most negative, D5 = most positive) |
 | EMH | Efficient Market Hypothesis |
 | EPS | Earnings per share |
-| IDX / BEI | Indonesia Stock Exchange (Bursa Efek Indonesia) |
+| IDX | Indonesia Stock Exchange |
 | IFRS | International Financial Reporting Standards |
-| IHSG | Indeks Harga Saham Gabungan (Jakarta Composite Index) |
-| KSEI | Kustodian Sentral Efek Indonesia (Indonesian Central Securities Depository) |
+| IHSG | Jakarta Composite Index |
+| KSEI | Indonesian Central Securities Depository |
 | LQ45 | IDX index of 45 stocks with high liquidity and large market capitalization |
-| MSCI | Global index provider whose market classification guides international funds |
-| OJK | Otoritas Jasa Keuangan (Financial Services Authority) |
+| OJK | Indonesian Financial Services Authority |
 | PEAD | Post-earnings announcement drift |
-| PSAK | Pernyataan Standar Akuntansi Keuangan (Indonesian accounting standards) |
+| PSAK | Indonesian Financial Accounting Standards |
 | SID | Single Investor Identification (investor account count published by KSEI) |
 | SUE | Standardized unexpected earnings (earnings surprise) |
 | SUER | Quintile rank of SUE within a calendar quarter (1 to 5) |
+| VAS | Vietnamese Accounting Standards |
 
 ---
 
-# BAB I
+# CHAPTER I
 # INTRODUCTION
 
 ## 1.1 Research Background
@@ -159,30 +148,31 @@ The efficient market hypothesis states that, in a market that is efficient in th
 
 The evidence has repeatedly contradicted this prediction. Ball and Brown (1968) were the first to show that stock prices keep moving in the direction of the earnings surprise after the announcement. Bernard and Thomas (1989, 1990) confirmed that stocks with the most positive surprises continue to earn positive abnormal returns, and stocks with the most negative surprises continue to earn negative abnormal returns, for about 60 trading days. They attribute this post-earnings announcement drift (PEAD) to investors failing to recognize what current earnings imply for future earnings. Fama (1998, p. 286) calls PEAD the "granddaddy of underreaction events", and a replication fifty years after the original study still finds that post-announcement returns can be predicted to a degree from the announcement (Ball & Brown, 2019).
 
-PEAD is often described as a global phenomenon, but its size differs widely across countries. Hung et al. (2015) show that the drift is not significant in several markets, including Belgium, Denmark, Finland, France, Greece, Spain, India and Brazil, during certain periods, and that it weakened in some countries after mandatory adoption of International Financial Reporting Standards (IFRS). Whether PEAD exists in a given market is therefore an empirical question rather than an assumption. In emerging Asia, Ho et al. (2024) document PEAD in Vietnam using 20,491 firm-quarters from 2009 to 2020: buying the stocks with the highest earnings surprises and selling those with the lowest earns abnormal returns of 3.0%, 3.7% and 6.5% over 3, 30 and 60 trading days. The drift remains 5.0% over 60 days even among the largest firms. Ho et al. (2024) link this partly to Vietnam's weaker accounting standards, and they note that Indonesia, Thailand and the Philippines have accounting systems closer to international standards or adopted corporate governance guidelines earlier. Whether drift also appears in such a market is left open.
+PEAD is often described as a global phenomenon, but its size differs widely across countries. Hung et al. (2015) show that the drift is not significant in several markets, including Belgium, Denmark, Finland, France, Greece, Spain, India and Brazil, during certain periods, and that it weakened in some countries after mandatory adoption of International Financial Reporting Standards (IFRS). Whether PEAD exists in a given market is therefore an empirical question rather than an assumption. In emerging Asia, Ho et al. (2024) document PEAD in Vietnam using 20,491 firm-quarters from 2009 to 2020: buying the stocks with the highest earnings surprises and selling those with the lowest earns abnormal returns of 3.0%, 3.7% and 6.5% over 3, 30 and 60 trading days. The drift remains 5.0% over 60 days even among the largest firms. Ho et al. (2024) attribute Vietnam's drift partly to weaker accounting standards—citing the World Bank (2016)—and note that Indonesia, Thailand and the Philippines operate accounting systems closer to international standards or adopted corporate governance guidelines earlier, leaving open whether drift persists in those markets.
 
-Indonesia is a relevant setting for answering that question. Its accounting system is closer to international standards than Vietnam's (Ho et al., 2024), while its investor base has grown very quickly. The Indonesian Central Securities Depository (KSEI) recorded about 14.8 million capital-market investor accounts (SID) at the end of 2024 and 20.12 million by 19 December 2025, an increase of 35% in one year; about 8.5 million of these accounts hold equities (Irawati, 2025). Markets with many new, individual investors are where limited attention is most likely to slow the processing of earnings news (DellaVigna & Pollet, 2009; Hirshleifer et al., 2009). Preliminary Indonesian evidence points in this direction. Nainggolan (2025) studies 621 IDX firms and finds significant abnormal returns in the first week after earnings releases and drift lasting up to 30 days. Wijayana and Achjari (2020) report that Indonesian investors need time to recognize the value implications of information technology investment announcements in an environment of thin trading. Ramdhani (2021) finds that the components of the earnings surprise are related to PEAD on the IDX over 2017–2019.
+Ho et al. (2024) do not detail the underlying accounting gap, but official jurisdictional assessments establish clear procedural differences between Vietnam and Indonesia. Vietnamese listed firms prepare statutory financial statements under 26 Vietnamese Accounting Standards (VAS) issued between 2001 and 2005 from earlier IAS versions, without adopting subsequent IFRS revisions or IFRIC interpretations (IFRS Foundation, 2016; World Bank, 2016). Fifteen IFRS/IAS standards have no VAS equivalent—notably financial instruments (IAS 32, IAS 39, IFRS 9), fair value measurement (IFRS 13), and discounted cash-flow impairment—leaving VAS reliant on historical cost, aging-based provisioning matrices, and Ministry of Finance circulars that can even be overridden by ad hoc state instructions for state-owned enterprises (World Bank, 2016). Indonesian listed firms, by contrast, report under Indonesian Financial Accounting Standards (PSAK), which are substantially converged with IFRS with roughly a one-year lag behind IASB effective dates and an ongoing formal endorsement process (IFRS Foundation, 2024).
 
-The question has become urgent in 2026, because the quality of Indonesia's market information environment is now under international scrutiny. Moody's changed the outlook on Indonesia's Baa2 sovereign rating to negative in February 2026, citing reduced predictability in policymaking that "points to weakening governance" (Moody's Ratings, 2026, p. 1), and Fitch changed its outlook on Indonesia's BBB rating to negative in March 2026, citing increasing policy uncertainty (Fitch Ratings, 2026). In October 2026, MSCI proposed reclassifying the MSCI Indonesia Indexes from Emerging Market to Standalone Market status. MSCI reported that investors had raised concerns about "persistent opacity in shareholding structures and suspected coordinated trading behavior" (MSCI, 2026, p. 1), and that despite reforms, including disclosure of shareholders above 1% and a roadmap to a 15% minimum free float, concerns remained about market dysfunction (MSCI, 2026). MSCI will decide by June 2027. All of these signals concern the same underlying issue: whether public information is reflected in Indonesian stock prices quickly and fairly. PEAD is a direct, measurable indicator of that issue, and Ho et al. (2024) show that the drift is larger where ownership is concentrated in insiders and information is more opaque. Evidence on how efficiently earnings news is priced in Indonesia's leading stocks is therefore relevant not only to investors but to the credibility of the market as a whole.
+These accounting differences matter for both the calculation and the expected magnitude of PEAD relative to Ho et al. (2024). Methodologically, although this study uses the same seasonal-EPS surprise formula (Equation 2), its EPS numerator reflects IFRS-converged recognition—fair-value remeasurements, modern impairment, and updated revenue and lease rules flow into quarterly earnings under PSAK, whereas VAS historical-cost and rule-based provisioning conventions can delay or omit such effects (World Bank, 2016). In addition, IDX interim reports present cumulative year-to-date figures, requiring quarterly differencing (Equation 1) to isolate discrete quarterly EPS. Empirically, Hung et al. (2015) show that IFRS-driven gains in disclosure and comparability reduce valuation uncertainty and lower quarterly PEAD by 2.75% after mandatory adoption. Under PSAK, earnings news should therefore be less ambiguous than under VAS, predicting a smaller PEAD spread in Indonesia than in Vietnam.
 
-These Indonesian studies, however, use samples that span the whole exchange, where many stocks trade thinly. Chordia et al. (2009) show that PEAD is concentrated in illiquid stocks and that transaction costs absorb 66–100% of the paper profit of trading on it, while Mendenhall (2004) shows that the drift is larger where arbitrage is riskier. A drift found in a whole-market sample may therefore be impossible to trade and may say little about how efficiently the most important stocks are priced. This study focuses instead on the LQ45 index, which consists of the 45 IDX stocks with the highest liquidity and large market capitalization and whose constituents the IDX reviews periodically, with major reviews in February and August. LQ45 stocks are the most closely followed by analysts, institutional investors and the media, so they are the hardest place in Indonesia to find underreaction. If drift exists here, it is economically meaningful because it can be traded at low cost; if it does not, that result is itself informative about how quickly earnings news is priced in the liquid segment of the market.
+At the same time, Indonesia's investor base has grown rapidly. The Indonesian Central Securities Depository (KSEI) recorded about 14.8 million capital-market investor accounts (SID) at the end of 2024 and 20.12 million by 19 December 2025, an increase of 35% in one year; about 8.5 million of these accounts hold equities (Irawati, 2025). Markets with many new individual investors are where limited attention is most likely to slow the processing of earnings news (DellaVigna & Pollet, 2009; Hirshleifer et al., 2009). Preliminary Indonesian evidence points in this direction. Nainggolan (2025) studies 621 IDX firms and finds significant abnormal returns in the first week after earnings releases and drift lasting up to 30 days. Wijayana and Achjari (2020) report that Indonesian investors need time to recognize the value implications of information technology investment announcements in an environment of thin trading. Ramdhani (2021) finds that the components of the earnings surprise are related to PEAD on the IDX over 2017–2019.
 
-The study follows the hallmarks of scientific research (Sekaran & Bougie, 2016). It is purposive because it has a single, clearly stated aim: to test whether earnings surprises are followed by a drift among LQ45 stocks. It is rigorous because it applies the portfolio and regression tests established by Bernard and Thomas (1989) and applied by Ho et al. (2024), with event windows and hypotheses fixed in advance prior to data analysis. It is objective and replicable because every variable is computed from public IDX and market data using stated formulas, so another researcher can reproduce the results.
+These Indonesian studies, however, use samples that span the whole exchange, where many stocks trade thinly. Chordia et al. (2009) show that PEAD is concentrated in illiquid stocks and that transaction costs absorb 66–100% of the paper profit of trading on it, while Mendenhall (2004) shows that the drift is larger where arbitrage is riskier. A drift found in a whole-market sample may therefore be impossible to trade and may say little about how efficiently the most important stocks are priced. This study focuses instead on the LQ45 index, which consists of the 45 IDX stocks with the highest liquidity and large market capitalization and whose constituents the IDX reviews periodically. LQ45 stocks are the most closely followed by analysts, institutional investors and the media, so they are the hardest place in Indonesia to find underreaction. If drift exists here, it is economically meaningful because it can be traded at low cost; if it does not, that result is itself informative about how quickly earnings news is priced in the liquid segment of the market.
+
+Our aim is to test whether quarterly earnings surprises are followed by post-earnings announcement drift among non-financial LQ45 stocks on the IDX. We apply the portfolio-spread and panel-regression event-study methods of Bernard and Thomas (1989) and Ho et al. (2024), using pre-specified event windows and directional hypotheses. All variables are computed from public IDX filings, issuer reports, and daily market prices using stated formulas so that every result can be reproduced independently.
 
 ## 1.2 Problem Definition
 
-Sekaran and Bougie (2016) distinguish the symptoms that managers observe from the underlying problem that research must address. Table 1.1 separates the observable symptoms in the Indonesian market from the core problem faced by investors who trade LQ45 stocks.
+Although PEAD is documented internationally and prior Indonesian studies observe delayed price responses across the broader exchange, it remains unclear whether earnings surprises generate drift within the liquid LQ45 segment under Indonesia's IFRS-converged accounting regime. Table 1.1 summarizes the market context and core research problem defining the scope of this study.
 
-**Table 1.1. Business Symptoms versus the Core Management Problem**
+**Table 1.1. Core Research Problem and Market Context**
 
-| Level | Description |
+| Dimension | Description |
 |---|---|
-| Symptom 1 | Indonesian studies observe abnormal returns that continue for days or weeks after corporate and earnings announcements (Nainggolan, 2025; Wijayana & Achjari, 2020). |
-| Symptom 2 | The investor base grew by 35% in 2025 alone, from about 14.8 million to 20.12 million accounts (Irawati, 2025); many new individual investors are prone to limited attention. |
-| Symptom 3 | Earnings releases cluster close to regulatory reporting deadlines, so many reports reach the market on the same days, a condition linked to slower price responses (Hirshleifer et al., 2009). |
-| Symptom 4 | Existing Indonesian evidence comes from whole-market samples dominated by thinly traded stocks, so investors cannot tell whether the observed drift is tradable. |
-| Symptom 5 | In 2026, Moody's and Fitch moved Indonesia's rating outlook to negative and MSCI proposed downgrading Indonesia to Standalone Market status, citing opaque shareholding structures and market dysfunction (Fitch Ratings, 2026; Moody's Ratings, 2026; MSCI, 2026). |
-| Core management problem | Fund managers, securities analysts and retail investors who trade LQ45 stocks do not know whether earnings news is fully priced at the announcement or only gradually afterwards. They therefore cannot judge whether earnings-surprise information should enter their post-announcement buy, sell and rebalancing decisions. Regulators (OJK and the IDX), who must show international investors that the market works, lack evidence on whether earnings disclosure is efficiently absorbed even in the market's leading stocks. |
+| Broad-market evidence | Indonesian studies observe abnormal returns continuing for days or weeks after corporate and earnings releases (Nainggolan, 2025; Wijayana & Achjari, 2020), but rely on whole-market samples dominated by thinly traded stocks where drift may not be tradable. |
+| Retail investor growth | The investor base grew by 35% in 2025 alone, from about 14.8 million to 20.12 million accounts (Irawati, 2025), expanding the share of individual investors prone to limited attention. |
+| Reporting clustering | Quarterly earnings releases cluster near regulatory filing deadlines, so many reports reach the market on the same days, a condition linked to slower price responses (Hirshleifer et al., 2009). |
+| Accounting regime contrast | Indonesia's IFRS-converged PSAK differs materially from Vietnam's historical-cost VAS (IFRS Foundation, 2024; World Bank, 2016), leaving open whether the large drift found by Ho et al. (2024) extends to Indonesia's leading stocks. |
+| Core problem | Investors, analysts, and market regulators lack direct evidence on whether quarterly earnings news is fully priced at announcement or absorbed gradually among non-financial LQ45 stocks, where low trading costs make any persistent drift economically relevant. |
 | Research problem | Does the earnings surprise of non-financial LQ45 stocks have a positive effect on their cumulative abnormal return in the 60 trading days after the announcement (PEAD)? |
 
 Source: Compiled by the author.
@@ -201,7 +191,7 @@ Initial evidence that this problem is real comes from prior studies, summarized 
 
 Source: Compiled from the cited studies.
 
-Based on the symptoms and evidence above, the problem of this study is stated as follows. Although PEAD is documented as a robust anomaly internationally and preliminary Indonesian evidence suggests delayed price responses to announcements, it is not yet known whether earnings surprises are followed by a drift among the most liquid, large-capitalization stocks on the Indonesia Stock Exchange. Without this evidence, investors cannot determine whether earnings-surprise information remains useful after the announcement in the segment of the market where it could realistically be traded.
+Based on the market context and prior evidence above, the problem of this study is stated as follows. Although PEAD is documented as a robust anomaly internationally and preliminary Indonesian evidence suggests delayed price responses to announcements, it is not yet known whether earnings surprises are followed by a drift among the most liquid, large-capitalization stocks on the Indonesia Stock Exchange. Without this evidence, investors cannot determine whether earnings-surprise information remains useful after the announcement in the segment of the market where it could realistically be traded.
 
 ## 1.3 Research Questions and Research Objectives
 
@@ -242,12 +232,10 @@ d. **The IDX and OJK** obtain evidence on the information efficiency of the mark
 
 ### 1.4.4 Societal Impact
 
-The study is motivated by the public good as much as by trading. Its societal value lies in four areas:
+Beyond portfolio decisions, the study has broader public value in two areas:
 
 a. **Fairness for retail investors.** When prices adjust slowly, investors who trade on stale prices, typically less-informed individuals, buy too high or sell too low, while faster and better-informed traders capture the difference. With more than 20 million investor accounts in Indonesia, about 8.5 million of them holding equities (Irawati, 2025), the speed at which public information is priced is a question of fairness. Measuring PEAD shows how large this hidden transfer could be in the most widely held stocks.
-b. **Market credibility and access to capital.** MSCI's proposed reclassification and the negative rating outlooks question whether the Indonesian market functions well (MSCI, 2026). A downgrade would push passive foreign funds to sell Indonesian stocks, raising the cost of capital for listed firms that finance investment and employment. Objective evidence on information efficiency can help authorities show where the market works and where reform is still needed.
-c. **Evaluating transparency reforms.** The 2026 reforms (1% shareholder disclosure and a 15% minimum free float) aim to make information more transparent. This study provides a 2016–2025 baseline of how efficiently earnings news was priced before the reforms, against which their effect can later be judged.
-d. **Financial literacy.** Clear evidence on whether prices keep moving after earnings news gives educators and the IDX investor-education programs concrete material on how to read and use financial reports, instead of relying on rumours or social-media tips.
+b. **Financial literacy.** Clear evidence on whether prices keep moving after earnings news gives educators and the IDX investor-education programs concrete material on how to read and use financial reports, instead of relying on rumours or social-media tips.
 
 ## 1.5 Research Novelty
 
@@ -265,47 +253,46 @@ Table 1.4 positions this study against the closest prior studies. It is the only
 
 Source: Compiled by the author from the cited studies.
 
-Building on this positioning, the study differs from previous research in six respects:
+Building on this positioning, the study differs from previous research in five respects:
 
 1. **First earnings-surprise portfolio test of PEAD within the LQ45 index.** Previous Indonesian studies examine the whole exchange (Nainggolan, 2025; Ramdhani, 2021) or other types of announcements (Wijayana & Achjari, 2020). To the author's knowledge, no study has applied the quintile portfolio design of Bernard and Thomas (1989) and Ho et al. (2024) to the LQ45 segment alone.
 2. **A tradability lens.** Because LQ45 stocks can be traded in size at low cost, any drift found here cannot be dismissed as an artifact of illiquidity (Chordia et al., 2009). The study therefore answers a question that whole-market studies cannot: whether drift exists where it could actually be exploited.
-3. **An out-of-sample test of Ho et al. (2024).** Ho et al. (2024) explain Vietnamese drift partly by weak accounting standards and point to Indonesia as a market with standards closer to IFRS. Testing the same design in Indonesia directly addresses this open question.
+3. **An out-of-sample test of Ho et al. (2024) across accounting regimes.** Ho et al. (2024) attribute Vietnamese drift partly to historical-cost VAS and point to Indonesia's IFRS-converged PSAK as a stronger reporting environment (IFRS Foundation, 2024; World Bank, 2016). Testing the same design in Indonesia directly evaluates how drift behaves under closer IFRS alignment.
 4. **A recent, longer period.** The 2016–2025 window covers the COVID-19 shock and the recent surge in retail participation, a period not covered by the studies above.
-5. **Timely evidence for a market under scrutiny.** The study delivers a measure of information efficiency in Indonesia's leading stocks at the moment MSCI and the rating agencies are questioning the market's transparency (MSCI, 2026). It links an established finance anomaly to a live policy debate and provides a pre-reform baseline for evaluating the 2026 transparency reforms.
-6. **Methodological care specific to Indonesia.** Discrete quarterly EPS is derived from year-to-date interim reports, historical LQ45 constituent lists are used to mitigate survivorship bias, and the quarter, rather than the firm-quarter, is used as the unit of the portfolio test.
+5. **Methodological care specific to Indonesia.** Discrete quarterly EPS is derived from year-to-date interim reports, historical LQ45 constituent lists are used to mitigate survivorship bias, and the quarter, rather than the firm-quarter, is used as the unit of the portfolio test.
 
 ---
 
-# BAB II
+# CHAPTER II
 # LITERATURE REVIEW AND THEORETICAL FRAMEWORK
 
 ## 2.1 Literature Synthesis
 
 ### 2.1.1 State of the Art
 
-Research on PEAD has moved through three stages. The first stage established that the drift exists and is robust in the United States (Ball & Brown, 1968; Bernard & Thomas, 1989, 1990). The second stage asked why it exists, testing explanations based on investor underreaction, limited attention and limits to arbitrage (Chordia et al., 2009; DellaVigna & Pollet, 2009; Hirshleifer et al., 2009; Mendenhall, 2004). The third and current stage asks where and when it exists, examining how institutional settings, ownership structures and accounting standards across countries shape the drift (Cai et al., 2021; Dargenidou et al., 2018; Ho et al., 2024; Hung et al., 2015). This study belongs to the third stage. The literature is synthesized below by theme rather than by author.
+Research on PEAD has moved through three stages. The first stage established that the drift exists and is robust in the United States (Ball & Brown, 1968; Bernard & Thomas, 1989, 1990). The second stage asked why it exists, testing explanations based on investor underreaction, limited attention and limits to arbitrage (Chordia et al., 2009; DellaVigna & Pollet, 2009; Hirshleifer et al., 2009; Mendenhall, 2004). The third and current stage asks where and when it exists, examining how institutional settings, ownership structures and accounting standards across countries shape the drift (Cai et al., 2021; Dargenidou et al., 2018; Ho et al., 2024; Hung et al., 2015). This study belongs to the third stage.
 
-### 2.1.2 Theme 1: Existence and Persistence of PEAD
+### 2.1.2 Existence and Persistence of PEAD
 
 Ball and Brown (1968) showed that the direction of annual earnings changes predicts returns not only before but also after the announcement. Bernard and Thomas (1989) formed portfolios on standardized unexpected earnings and found that a strategy long in the highest decile and short in the lowest earned significant abnormal returns over the 60 trading days after the announcement, and that the drift could not be explained by risk. Bernard and Thomas (1990) then showed that prices behave as if investors treat quarterly earnings as a seasonal random walk, ignoring the positive autocorrelation of seasonal earnings changes; a large part of the drift is realized around the next few earnings announcements. Fama (1998) concluded that PEAD is one of the few anomalies that survives reasonable changes in method, and Ball and Brown (2019) found the original pattern still present fifty years later. Across these studies, the 60-day window after the announcement, starting on day +2, has become the standard measurement window.
 
-### 2.1.3 Theme 2: Cross-Country Variation and the Institutional Environment
+### 2.1.3 Cross-Country Variation and the Institutional Environment
 
-Hung et al. (2015) use the mandatory adoption of IFRS as an information shock and find that PEAD varies significantly across countries, is insignificant in several of them in some periods, and declined after countries adopted international accounting standards. Ho et al. (2024) extend the evidence to Vietnam, a frontier market with weak accounting standards, concentrated ownership and many individual investors, and document a 60-day spread of 6.5%. Cai et al. (2021) find that in China institutional ownership is positively related to PEAD, especially when institutions herd, contrary to the US view that institutions speed up price discovery. Evidence from Thailand shows that earnings releases carry mainly firm-specific rather than industry-wide information, while concentrated ownership and thin analyst coverage shape how that information is processed (Piyawannasuth, 2025). Together, these studies show that institutional features matter and that results from one market cannot simply be transferred to another, which is why Indonesia requires its own test.
+Hung et al. (2015) use the mandatory adoption of IFRS as an information shock and find that PEAD varies significantly across countries, is insignificant in several of them in some periods, and declined by 2.75% per quarter after countries adopted international accounting standards because richer disclosure and comparability reduce valuation uncertainty. Ho et al. (2024) extend the evidence to Vietnam—where listed firms still follow 2001–2005 VAS lacking equivalents for 15 IFRS/IAS standards including financial instruments and fair value measurement (IFRS Foundation, 2016; World Bank, 2016)—and document a 60-day spread of 6.5%. Indonesia's substantially IFRS-converged PSAK (IFRS Foundation, 2024) provides a sharper reporting contrast within Southeast Asia. Elsewhere in the region, Cai et al. (2021) find that in China institutional ownership is positively related to PEAD, especially when institutions herd, contrary to the US view that institutions speed up price discovery, while evidence from Thailand shows that earnings releases carry mainly firm-specific rather than industry-wide information under concentrated ownership and thin analyst coverage (Piyawannasuth, 2025). Together, these studies show that accounting standards and institutional features matter and that results from one market cannot simply be transferred to another.
 
-### 2.1.4 Theme 3: Investor Behaviour and Ownership
+### 2.1.4 Investor Behaviour and Ownership
 
 A common interpretation is that investors underreact to earnings news. Hirshleifer et al. (2009) show that when many firms announce on the same day, the immediate reaction is weaker and the subsequent drift stronger, consistent with limited attention. DellaVigna and Pollet (2009) find the same pattern for Friday announcements, when investors are less attentive. Ownership also matters: Dargenidou et al. (2018) show that insider trades that confirm the direction of the earnings news allow the drift to continue, and Ho et al. (2024) find a larger drift in Vietnamese firms with higher insider ownership but no significant effect of institutional ownership. These findings suggest that a market with a rapidly growing, retail-dominated investor base, such as Indonesia, is a plausible setting for underreaction.
 
-### 2.1.5 Theme 4: Liquidity and Limits to Arbitrage
+### 2.1.5 Liquidity and Limits to Arbitrage
 
-If informed traders could exploit PEAD freely, their trades would remove it. Mendenhall (2004) shows that the drift is larger for stocks with higher idiosyncratic risk, which makes arbitrage riskier. Chordia et al. (2009) find that PEAD is concentrated in illiquid stocks and that trading costs absorb most of the profit, so the anomaly persists because it is costly to trade. In Indonesia, Ramdhani (2021) finds that liquidity, measured by the Amivest ratio, does not moderate the relationship between the components of earnings surprise and PEAD. The theme implies a clear test: in highly liquid stocks, limits to arbitrage are weakest, so finding drift there would be strong evidence of underreaction, while finding none would be consistent with efficient pricing where arbitrage is cheap.
+If informed traders could exploit PEAD freely, their trades would remove it. Mendenhall (2004) shows that the drift is larger for stocks with higher idiosyncratic risk, which makes arbitrage riskier. Chordia et al. (2009) find that PEAD is concentrated in illiquid stocks and that trading costs absorb most of the profit, so the anomaly persists because it is costly to trade. In Indonesia, Ramdhani (2021) finds that liquidity, measured by the Amivest ratio, does not moderate the relationship between the components of earnings surprise and PEAD. This evidence implies a clear test: in highly liquid stocks, limits to arbitrage are weakest, so finding drift there would be strong evidence of underreaction, while finding none would be consistent with efficient pricing where arbitrage is cheap.
 
-### 2.1.6 Theme 5: Measuring Earnings Surprise and Abnormal Returns
+### 2.1.6 Measuring Earnings Surprise and Abnormal Returns
 
 Earnings surprise can be measured against analyst forecasts or against a time-series expectation. Livnat and Mendenhall (2006) show that both measures produce a significant drift and that the time-series measure, defined as the seasonal change in EPS scaled by price, is a valid alternative where forecasts are unavailable. Ho et al. (2024) adopt this measure for Vietnam for that reason. Abnormal returns are commonly computed as the difference between a stock's return and a benchmark return, and simple market-adjusted returns perform well in daily event studies (Brown & Warner, 1985). Ho et al. (2024) use size-adjusted returns as the main measure and market-index-adjusted returns as a robustness check, obtaining similar results. In thinly traded markets, beta estimates can be biased, which led Wijayana and Achjari (2020) to use adjusted betas; this concern is minor for LQ45 stocks, which trade every day.
 
-### 2.1.7 Theme 6: Indonesian Evidence
+### 2.1.7 Indonesian Evidence
 
 Nainggolan (2025) applies the market model to annual earnings releases of 621 IDX firms and finds no information leakage before the release but significant abnormal returns in the first week after it and drift up to 30 days, concluding that the IDX is not efficient in the semi-strong form. Wijayana and Achjari (2020) study information technology investment announcements from 2001 to 2016 and find that the market reaction occurs after, not around, the announcement. Ramdhani (2021) decomposes earnings surprise into unexpected cash flows and unexpected accruals and finds that both are related to PEAD for IDX firms over 2017–2019. All three studies point to delayed price responses in Indonesia, but each uses a broad sample, a different event type or a different surprise measure.
 
@@ -335,7 +322,7 @@ Source: Compiled by the author from the cited studies.
 
 ### 2.1.9 Research Gap
 
-The synthesis reveals five gaps. First, an **empirical gap**: Ho et al. (2024) leave open whether PEAD exists in a market with accounting closer to international standards, and no study has tested the earnings-surprise portfolio design among LQ45 stocks. Second, a **tradability gap**: Indonesian evidence comes from whole-market samples in which drift may be confined to illiquid stocks (Chordia et al., 2009), so it is unknown whether drift exists where it could be traded. Third, a **methodological gap**: existing Indonesian studies use annual releases (Nainggolan, 2025), non-earnings events (Wijayana & Achjari, 2020) or decomposed surprise measures (Ramdhani, 2021), rather than the standard quarterly SUE quintile spread that allows comparison with international results. Fourth, a **temporal gap**: no study covers the 2016–2025 period, which includes the COVID-19 shock and the recent surge in retail participation. Fifth, a **policy-relevance gap**: although MSCI and the rating agencies question the transparency of the Indonesian market (MSCI, 2026), no study provides recent evidence on how efficiently earnings news is priced in its leading stocks. This study addresses all five gaps by applying the design of Ho et al. (2024) to non-financial LQ45 stocks over 2016–2025.
+The synthesis reveals four gaps. First, an **empirical gap**: Ho et al. (2024) leave open whether PEAD persists in a regional market with IFRS-converged accounting standards (PSAK rather than VAS), and no study has tested the earnings-surprise portfolio design among LQ45 stocks. Second, a **tradability gap**: Indonesian evidence comes from whole-market samples in which drift may be confined to illiquid stocks (Chordia et al., 2009), so it is unknown whether drift exists where it could be traded. Third, a **methodological gap**: existing Indonesian studies use annual releases (Nainggolan, 2025), non-earnings events (Wijayana & Achjari, 2020) or decomposed surprise measures (Ramdhani, 2021), rather than the standard quarterly SUE quintile spread that allows comparison with international results. Fourth, a **temporal gap**: no study covers the 2016–2025 period, which includes the COVID-19 shock and the recent surge in retail participation. This study addresses all four gaps by applying the design of Ho et al. (2024) to non-financial LQ45 stocks over 2016–2025.
 
 ## 2.2 Theoretical Framework and Conceptual Model
 
@@ -355,9 +342,9 @@ Investors have limited time and cognitive capacity. When attention is scarce, be
 
 Shleifer and Vishny (1997) explain that mispricing can persist because arbitrage is costly and risky. For PEAD, the drift persists where trading costs and idiosyncratic risk are high (Chordia et al., 2009; Mendenhall, 2004). This theory explains why the choice of LQ45 matters: liquidity lowers the cost of arbitrage, so the theory predicts a smaller drift among these stocks. The hypotheses below follow the underreaction and limited-attention predictions; limits-to-arbitrage theory explains why the test in LQ45 is demanding and why a non-significant result would still be informative.
 
-### 2.2.5 Information Environment and Transparency
+### 2.2.5 Information Environment and Accounting Standards
 
-The speed at which prices absorb earnings news also depends on the quality of the information environment. Drift declined after countries adopted international accounting standards (Hung et al., 2015) and is stronger where ownership is concentrated among insiders, because concentrated ownership makes earnings more opaque and harder for outside investors to interpret (Ho et al., 2024). Insiders whose trades confirm the earnings news can also prolong the drift (Dargenidou et al., 2018). This perspective connects PEAD to the 2026 debate on Indonesian market transparency: concerns about opaque shareholding structures (MSCI, 2026) are, in theoretical terms, concerns about an information environment that slows the incorporation of public news into prices. A drift among LQ45 stocks would indicate that such frictions affect even the market's most visible firms.
+The speed at which prices absorb earnings news also depends on the quality of the financial reporting environment. Hung et al. (2015) show that PEAD declined by 2.75% per quarter after countries mandated IFRS adoption, because higher disclosure quality and cross-firm comparability reduce valuation uncertainty and allow investors to react more completely at the announcement. Conversely, drift is stronger where accounting standards are weaker—as in Vietnam's historical-cost VAS regime (IFRS Foundation, 2016; World Bank, 2016)—or where concentrated insider ownership makes earnings harder for outside investors to interpret (Dargenidou et al., 2018; Ho et al., 2024). Because Indonesian listed firms report under IFRS-converged PSAK (IFRS Foundation, 2024), this framework predicts a smaller drift in LQ45 than in Vietnam, while any remaining drift would indicate that underreaction or limited attention persists despite closer international accounting alignment.
 
 ### 2.2.6 Integrating the Theories
 
@@ -435,12 +422,12 @@ Source: Compiled by the author.
 
 ---
 
-# BAB III
+# CHAPTER III
 # RESEARCH METHODOLOGY
 
 ## 3.1 Research Design
 
-This study is a quantitative, hypothesis-testing study that uses an archival event-study design (Brown & Warner, 1985; Fama et al., 1969). Its purpose is explanatory: it tests whether earnings surprise predicts subsequent abnormal returns, as stated in H1 to H3. The researcher does not manipulate any variable; the data are generated by actual trading on the IDX. The design follows Ho et al. (2024) so that the results can be compared directly with evidence from Vietnam. Table 3.1 summarizes the design elements in the terms used by Sekaran and Bougie (2016).
+This study employs an archival event-study design using secondary IDX data (Brown & Warner, 1985; Fama et al., 1969), following Ho et al. (2024) so that the Indonesian findings can be compared directly with Vietnam. Table 3.1 summarizes the core design elements.
 
 **Table 3.1. Research Design Elements**
 
@@ -454,7 +441,7 @@ This study is a quantitative, hypothesis-testing study that uses an archival eve
 | Unit of analysis | Firm-quarter (one earnings announcement); the quarter for the portfolio t-test | Each announcement is one event |
 | Data | Quantitative secondary data from the IDX and public market sources | Public, objective and replicable |
 
-Source: Compiled by the author based on Sekaran and Bougie (2016).
+Source: Compiled by the author.
 
 Figure 3.1 shows the research procedure, from defining the universe to the robustness checks.
 
@@ -507,7 +494,7 @@ where EPS<sup>YTD</sup><sub>q</sub> is cumulative EPS up to quarter q of the sam
 
 <div class="equation" data-no="2">SUE<sub>i,t</sub> = (EPS<sub>i,t</sub> − EPS<sub>i,t−4</sub>) / P<sub>i,t</sub></div>
 
-where EPS<sub>i,t</sub> is the EPS of firm i in quarter t, EPS<sub>i,t−4</sub> is the EPS of the same quarter one year earlier, adjusted for stock splits, bonus shares and rights issues so that it is on the same per-share basis, and P<sub>i,t</sub> is the closing price on the last trading day of quarter t. Each quarter, firms are sorted into five quintiles by SUE, and SUER takes values 1 (D1, most negative) to 5 (D5, most positive). Daily returns and abnormal returns are:
+where EPS<sub>i,t</sub> is the EPS of firm i in quarter t, EPS<sub>i,t−4</sub> is the EPS of the same quarter one year earlier, adjusted for stock splits, bonus shares and rights issues so that it is on the same per-share basis, and P<sub>i,t</sub> is the closing price on the last trading day of quarter t. Although Equation (2) matches Ho et al. (2024), the EPS inputs are prepared under Indonesia's IFRS-converged PSAK—which incorporates fair-value remeasurements and modern impairment rules rather than Vietnam's historical-cost VAS (IFRS Foundation, 2024; World Bank, 2016)—and require year-to-date differencing via Equation (1) because IDX interim filings report cumulative figures. Each quarter, firms are sorted into five quintiles by SUE, and SUER takes values 1 (D1, most negative) to 5 (D5, most positive). Daily returns and abnormal returns are:
 
 <div class="equation" data-no="3">R<sub>i,d</sub> = (P<sub>i,d</sub> − P<sub>i,d−1</sub>) / P<sub>i,d−1</sub>;   AR<sub>i,d</sub> = R<sub>i,d</sub> − R<sub>IHSG,d</sub></div>
 
@@ -546,7 +533,7 @@ b. the firm is not in the financial sector, because its accounting (for example,
 c. the firm has financial statements for eight consecutive quarters, so that EPS<sub>t−4</sub> and the derived quarterly EPS are available; and
 d. trading data are available to compute CAR from day −1 to day +61.
 
-**Step 4: Determine the sample size.** The sample size is not set by a formula; all firm-quarters that meet the criteria are used. With about 37–40 non-financial constituents per period over 40 quarters, the maximum is about 1,500–1,600 firm-quarter observations before filtering, and each quintile holds about seven to eight stocks per quarter. This size is adequate for two reasons. First, the portfolio t-test uses 40 quarterly spreads, above the minimum of 30 that Sekaran and Bougie (2016) recommend for most research; with 40 observations, a one-tailed test at α = 0.05 has 80% power to detect a mean spread of about 0.39 standard deviations of the quarterly spread. Second, the regression test uses all firm-quarters, which gives ample degrees of freedom for a model with one variable of interest and quarter fixed effects.
+**Step 4: Determine the sample size.** The sample size is not set by a formula; all firm-quarters that meet the criteria are used. With about 37–40 non-financial constituents per period over 40 quarters, the maximum is about 1,500–1,600 firm-quarter observations before filtering, and each quintile holds about seven to eight stocks per quarter. This size is adequate for two reasons. First, the portfolio t-test uses 40 quarterly spreads, exceeding the conventional 30-observation threshold for large-sample t-inference; with 40 observations, a one-tailed test at α = 0.05 has 80% power to detect a mean spread of about 0.39 standard deviations of the quarterly spread. Second, the regression test uses all firm-quarters, which gives ample degrees of freedom for a model with one variable of interest and quarter fixed effects.
 
 **Step 5: Sampling process.** Price data and financial statements were collected for each stock and quarter. The number of observations excluded at each criterion is recorded in a sample selection table, following Table 1 of Ho et al. (2024). Table 3.4 shows the template format that is completed with the realized counts in Table 4.1.
 
@@ -572,7 +559,7 @@ The study uses documentation of secondary data only; no questionnaire, interview
 |---|---|---|
 | LQ45 constituent lists, 2016–2025 | IDX announcements (www.idx.co.id) | Download each review (24 reviews: semi-annual in 2016–2023, quarterly in 2024–2025); record effective dates |
 | Quarterly financial statements (EPS, shares outstanding) | IDX listed-company disclosure pages, supplemented by issuer annual reports/investor-relations releases and public financial aggregators | Record cumulative EPS per report; derive discrete quarterly EPS with Equation (1) and reconcile against annual EPS |
-| Earnings announcement date | IDX disclosure system (*keterbukaan informasi*), supplemented by issuer and financial press records for pre-2019 years | Date the statement is first published; if published after market close, day 0 is the next trading day |
+| Earnings announcement date | IDX disclosure system, supplemented by issuer and financial press records for pre-2019 years | Date the statement is first published; if published after market close, day 0 is the next trading day |
 | Daily closing prices, IHSG, and LQ45 index | Public market data (Yahoo Finance adjusted closing prices) | Use prices adjusted for stock splits, bonus shares, rights issues, and dividends; screen extreme daily returns |
 | Corporate actions | IDX announcements and issuer reports | Verify split and FX adjustment factors for EPS and prices |
 
@@ -643,7 +630,6 @@ Table 3.8 lists the robustness checks planned to show that the conclusions do no
 | 30-day window, CAR(+2,+31) | Shows how much of the drift occurs in the first month |
 | Excluding 2020 quarters | Removes the COVID-19 crash and recovery |
 | Median spread and Wilcoxon signed-rank test | Limits the influence of outliers |
-| Supplementary: Q1–Q3 2026 announcements (descriptive) | Intended to examine whether the drift pattern changed during the 2026 MSCI and rating-agency scrutiny; omitted in Section 4.4 because post-announcement windows were incomplete at the time of analysis |
 
 Source: Compiled by the author.
 
